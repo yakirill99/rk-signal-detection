@@ -25,8 +25,9 @@ jobs:
       - name: openapi.json идемпотентен
         run: |
           # регенерируем в temp и сверяем с закоммиченным эталоном
+          # (working-directory: backend → путь к фронтенду через ../)
           uv run python -m degradation.openapi > /tmp/openapi_now.json
-          diff frontend/src/api/openapi.json /tmp/openapi_now.json \
+          diff ../frontend/src/api/openapi.json /tmp/openapi_now.json \
             && echo "openapi stable" \
             || { echo "frontend/src/api/openapi.json устарел: python -m degradation.openapi > frontend/src/api/openapi.json"; exit 1; }
 
