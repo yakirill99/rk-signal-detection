@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy
+      - run: uv run pytest tests --cov --cov-report=term
+      - name: openapi.json идемпотентен
+        run: |
+          uv run python -m degradation.openapi > src_api_openapi.json
+          cd .. && cp frontend/src/api/openapi.json backend/openapi_before.json 2>/dev/null || touch backend/openapi_before.json
+          cd backend && uv run python -m degradation.openapi > openapi_after.json
+          diff openapi_before.json openapi_after.json && echo "openapi stable"
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm test
+      - run: pnpm build
+      - name: schema.d.ts соответствует openapi.json
+        run: |
+          pnpm openapi
+          git diff --exit-code -- src/api/schema.d.ts || (echo "schema.d.ts устарел: запустите just openapi" && exit 1)

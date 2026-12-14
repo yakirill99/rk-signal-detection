@@ -1,0 +1,14 @@
+# Полный прогон: оба датасета, включая A5-квантование и PhysioNet.
+run_id: "full"
+dataset: "bnci2014_001"
+seed: 42
+bootstrap_n: 1000
+decoders: ["csp_lda", "fbcsp_svm", "mdm", "ts_lr"]
+axes: ["a1", "a2", "a3", "a4", "a5"]
+levels:
+  a1: [-10, -5, 0, 5, 10, 20]
+  a2: [10, 25, 50]
+  a3: [0.5, 1.0, 2.0]
+  a4: [100, 250, 500]
+  a5: [10, 8, 6]
+max_subjects: 0

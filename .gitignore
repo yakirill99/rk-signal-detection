@@ -1,0 +1,32 @@
+# данные и кэши
+data/
+!data/README.md
+*.npz
+*.gdf
+*.edf
+*.mat
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# node
+node_modules/
+dist/
+
+# артефакты больших прогонов (эталонный demo-seed42 коммитим)
+artifacts/runs/*
+!artifacts/runs/demo-seed42/**
+artifacts/models/
+
+# IDE / OS
+.idea/
+.DS_Store
+*.log
+.env

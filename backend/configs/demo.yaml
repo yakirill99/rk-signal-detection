@@ -1,0 +1,14 @@
+# Демо-конфиг: полный прогон BNCI 2a, 4 декодера × 4 оси × уровни, seed 42.
+# Целевое время ≤ 3 мин на 4 CPU (NFR-4).
+run_id: "demo-seed42"
+dataset: "bnci2014_001"
+seed: 42
+bootstrap_n: 300
+decoders: ["csp_lda", "fbcsp_svm", "mdm", "ts_lr"]
+axes: ["a1", "a2", "a3", "a4"]
+levels:
+  a1: [-10, -5, 0, 5, 10, 20]   # SNR, дБ
+  a2: [10, 25, 50]              # % каналов
+  a3: [0.5, 1.0, 2.0]           # alpha·sigma
+  a4: [100, 250, 500]           # мс
+max_subjects: 0                 # все 9

@@ -1,0 +1,19 @@
+services:
+  backend:
+    build: ./backend
+    volumes:
+      # офлайн-демо: данные и артефакты read-only (NFR-6)
+      - ../data:/data:ro
+      - ./artifacts:/data/artifacts:ro
+    environment:
+      - DEGRADATION_DATA_DIR=/data/cache/epochs
+      - DEGRADATION_ARTIFACTS_DIR=/data/artifacts
+    expose:
+      - "8000"
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8000:80"
+    depends_on:
+      - backend

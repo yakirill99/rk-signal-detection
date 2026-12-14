@@ -1,0 +1,7 @@
+# Инструменты проекта (см. docs/Стек.md §1.1, §2.1)
+[tools]
+python = "3.13"
+node = "22"
+uv = "latest"
+pnpm = "10"
+just = "latest"
