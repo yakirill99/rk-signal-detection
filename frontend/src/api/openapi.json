@@ -23,7 +23,11 @@
             "type": "array"
           }
         },
-        "required": ["run_id", "taus", "series"],
+        "required": [
+          "run_id",
+          "taus",
+          "series"
+        ],
         "title": "Abstain",
         "type": "object"
       },
@@ -46,7 +50,12 @@
             "type": "number"
           }
         },
-        "required": ["tau", "coverage", "risk", "n_accepted"],
+        "required": [
+          "tau",
+          "coverage",
+          "risk",
+          "n_accepted"
+        ],
         "title": "AbstainPoint",
         "type": "object"
       },
@@ -70,7 +79,10 @@
             ]
           }
         },
-        "required": ["points", "working_point"],
+        "required": [
+          "points",
+          "working_point"
+        ],
         "title": "AbstainSeries",
         "type": "object"
       },
@@ -101,7 +113,12 @@
             "type": "array"
           }
         },
-        "required": ["run_id", "decoder", "per_subject", "top5"],
+        "required": [
+          "run_id",
+          "decoder",
+          "per_subject",
+          "top5"
+        ],
         "title": "ChannelImportance",
         "type": "object"
       },
@@ -136,7 +153,12 @@
             "type": "object"
           }
         },
-        "required": ["run_id", "decoders", "axes", "series"],
+        "required": [
+          "run_id",
+          "decoders",
+          "axes",
+          "series"
+        ],
         "title": "Curves",
         "type": "object"
       },
@@ -172,7 +194,12 @@
             "type": "string"
           }
         },
-        "required": ["status", "version", "artifacts_found", "n_runs"],
+        "required": [
+          "status",
+          "version",
+          "artifacts_found",
+          "n_runs"
+        ],
         "title": "Health",
         "type": "object"
       },
@@ -258,7 +285,12 @@
             "type": "integer"
           }
         },
-        "required": ["run_id", "trial_idx", "axis", "level"],
+        "required": [
+          "run_id",
+          "trial_idx",
+          "axis",
+          "level"
+        ],
         "title": "PreviewRequest",
         "type": "object"
       },
@@ -277,7 +309,11 @@
             "type": "string"
           }
         },
-        "required": ["id", "has_summary", "has_config"],
+        "required": [
+          "id",
+          "has_summary",
+          "has_config"
+        ],
         "title": "RunInfo",
         "type": "object"
       },
@@ -302,7 +338,10 @@
             "type": "array"
           }
         },
-        "required": ["runs", "default_run"],
+        "required": [
+          "runs",
+          "default_run"
+        ],
         "title": "RunsList",
         "type": "object"
       },
@@ -338,7 +377,11 @@
             "type": "string"
           }
         },
-        "required": ["run_id", "entries", "failure_points"],
+        "required": [
+          "run_id",
+          "entries",
+          "failure_points"
+        ],
         "title": "Summary",
         "type": "object"
       },
@@ -419,7 +462,12 @@
             "type": "integer"
           }
         },
-        "required": ["trial_idx", "y_true", "predicted", "confidence"],
+        "required": [
+          "trial_idx",
+          "y_true",
+          "predicted",
+          "confidence"
+        ],
         "title": "TrialRow",
         "type": "object"
       },
@@ -445,7 +493,12 @@
             "type": "array"
           }
         },
-        "required": ["run_id", "subject", "total", "trials"],
+        "required": [
+          "run_id",
+          "subject",
+          "total",
+          "trials"
+        ],
         "title": "TrialsPage",
         "type": "object"
       },
@@ -481,7 +534,11 @@
             "type": "string"
           }
         },
-        "required": ["loc", "msg", "type"],
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
         "title": "ValidationError",
         "type": "object"
       }
