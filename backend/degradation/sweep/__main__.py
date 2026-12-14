@@ -31,11 +31,12 @@ from degradation.services.store import (
     write_run_artifacts,
 )
 
-# .../repo/backend/degradation/sweep/__main__.py → parents[3] = repo; data/ рядом с repo
+# .../repo/backend/degradation/sweep/__main__.py → parents[3] = repo
+# data/ живёт рядом с репо (в .gitignore), артефакты — внутри репо (ADR-0002):
+# API ищет их в <repo>/artifacts/runs, значит свип обязан писать туда же.
 REPO_ROOT = Path(__file__).resolve().parents[3]
-PROJECT_ROOT = REPO_ROOT.parent
-DATA_DIR = PROJECT_ROOT / "data" / "cache" / "epochs"
-ARTIFACTS_DIR = PROJECT_ROOT / "artifacts"
+DATA_DIR = REPO_ROOT.parent / "data" / "cache" / "epochs"
+ARTIFACTS_DIR = REPO_ROOT / "artifacts"
 
 
 def load_config(path: Path) -> dict[str, Any]:

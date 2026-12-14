@@ -17,9 +17,10 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+# только mne: чтение .mat/.edf; загрузка — urllib (scripts/prepare_data.py).
+# moabb не используется: тянет тяжёлые зависимости ради одной ссылки на зеркало.
 prep = [
     "mne>=1.8",
-    "moabb>=1.0",
 ]
 
 [dependency-groups]

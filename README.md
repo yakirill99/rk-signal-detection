@@ -18,6 +18,48 @@ just up       # docker compose → http://localhost:8000
 Без Docker: `just sync && just web-sync && just serve` (API на :8000) и
 `just web` (фронт на :5173, проксирует /api).
 
+## Troubleshooting (типовые проблемы)
+
+**`mise ERROR No version is set for shim: just`** — mise установлен, но не знает,
+какую версию `just` запускать. Лечится одной командой (версия уже есть в `mise.toml`,
+просто нужно включить её глобально):
+
+```bash
+mise use -g just@1.58.0        # или любой @latest
+just --version                  # проверка
+```
+
+Если mise не нужен вовсе — поставьте инструменты напрямую, `justfile` их вызывает
+как обычные бинарники:
+
+```bash
+# Ubuntu/WSL, без mise:
+sudo apt install -y just        # или: cargo install just / brew install just
+curl -LsSf https://astral.sh/uv/install.sh | sh   # uv
+npm install -g pnpm@10                             # pnpm (нужен Node 22+)
+```
+
+**`gi: command not found`** — опечатка в вашей консоли, команда называется `git`.
+
+**Демо без `just` вообще** (каждая команда из `justfile` — обычный скрипт):
+
+```bash
+cd backend && uv sync --extra prep --group dev
+uv run --extra prep python -m scripts.prepare_data --all          # = just data
+uv run python -m degradation.sweep --config configs/demo.yaml    # = just run
+uv run uvicorn degradation.api.app:app --port 8000               # = just serve
+cd ../frontend && pnpm install && pnpm dev                        # = just web
+```
+
+**Docker в WSL**: `just up` требует Docker Desktop (Windows) с включённой
+интеграцией WSL, либо `docker engine` внутри WSL. Если Docker нет — используйте
+вариант без Docker выше (`just serve` + `just web`), демо полностью работает
+и так: артефакты эталонного прогона уже в репозитории.
+
+**Данные (1.8 ГБ)** качаются в `../data` — рядом с клоном репозитория, не внутри
+него (в `.gitignore`). Если диск C: в WSL мал, примонтируйте `~/projects` на
+другой диск или задайте `--raw-dir/--cache-dir` в `just data`.
+
 ## Что внутри
 
 - **Данные**: BCI Competition IV-2a (BNCI2014-001, 9 испытуемых, 4 класса,
