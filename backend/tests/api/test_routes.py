@@ -1,13 +1,14 @@
-"""Тесты API-роутов (план T5.3): httpx.AsyncClient + фикстура tiny_run.
+"""Тесты API-роутов (план T5.3): httpx AsyncClient + фикстура tiny_run.
 
 Покрытие всех 9 эндпоинтов на артефактах-заглушках (2 испытуемых, 10 триалов).
+Данные фикстуры полностью синтетические (rng с seed), реальный кэш не нужен —
+тесты идут зелёными в CI без `just data` (блокер №1 из ревью).
 Latency preview — отдельный тест (NFR-3).
 """
 
 from __future__ import annotations
 
 import json
-import shutil
 from pathlib import Path
 from typing import Any
 
@@ -15,31 +16,57 @@ import numpy as np
 import pytest
 from fastapi.testclient import TestClient
 
-REPO_ROOT = Path(__file__).resolve().parents[3]
-DATA_ROOT = REPO_ROOT.parent / "data" / "cache" / "epochs"
+# 6 каналов достаточно всем декодерам: CSP/FBCSP/MDM/TS работают от 4;
+# имена стандартные, чтобы _positions() в channels.py знала координаты
+CH_NAMES: tuple[str, ...] = ("C3", "Cz", "C4", "FC1", "FC2", "Pz")
+SFREQ = 250.0
+
+
+def make_subject_npz(path: Path, n_train: int = 24, n_test: int = 16, seed: int = 7) -> None:
+    """Синтетический испытуемый: 4 класса с разными частотными паттернами.
+
+    Классы различимы (10 Гц μ-ритм vs 20 Гц β vs фаза), чтобы декодеры
+    обучались, а не падали в шанс; размер крошечный — тесты быстрые.
+    """
+    rng = np.random.default_rng(seed)
+    n_ch, n_times = len(CH_NAMES), 250  # 1 с
+    t = np.arange(n_times) / SFREQ
+
+    def epoch(class_id: int) -> np.ndarray:
+        # у каждого класса своя комбинация амплитуд 10/20/30 Гц по каналам
+        x = np.zeros((n_ch, n_times))
+        for ch in range(n_ch):
+            f1 = 10.0 + 2.0 * class_id
+            a1 = 1.0 + 0.3 * ((ch + class_id) % 4)
+            x[ch] = a1 * np.sin(2 * np.pi * f1 * t + 0.5 * ch)
+            x[ch] += 0.5 * np.sin(2 * np.pi * 22.0 * t + class_id)
+        return x + rng.normal(0, 0.3, x.shape)
+
+    def make_xy(n: int) -> tuple[np.ndarray, np.ndarray]:
+        y = rng.integers(0, 4, size=n)
+        return np.stack([epoch(int(c)) for c in y]), y
+
+    x_train, y_train = make_xy(n_train)
+    x_test, y_test = make_xy(n_test)
+    np.savez_compressed(
+        path,
+        x_train=x_train,
+        y_train=y_train,
+        x_test=x_test,
+        y_test=y_test,
+        ch_names=np.array(CH_NAMES),
+        sfreq=np.array(SFREQ),
+    )
 
 
 @pytest.fixture()
 def tiny_env(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> dict[str, Any]:
-    """Мини-кэш данных + мини-артефакты: 2 испытуемых, 10 триалов."""
-    # кэш данных
-    src = DATA_ROOT / "bnci2014_001" / "s01.npz"
+    """Мини-кэш данных + мини-артефакты: 2 синтетических испытуемых."""
+    # синтетический кэш данных — без копирования реальных npz (ревью, блокер №1)
     data_dir = tmp_path / "data" / "bnci2014_001"
     data_dir.mkdir(parents=True)
-    for subj in ("s01", "s02"):
-        if (DATA_ROOT / "bnci2014_001" / f"{subj}.npz").exists():
-            shutil.copy(DATA_ROOT / "bnci2014_001" / f"{subj}.npz", data_dir / f"{subj}.npz")
-        else:
-            d = np.load(src, allow_pickle=True)
-            np.savez_compressed(
-                data_dir / f"{subj}.npz",
-                x_train=d["x_train"][:10],
-                y_train=d["y_train"][:10],
-                x_test=d["x_test"][:10],
-                y_test=d["y_test"][:10],
-                ch_names=d["ch_names"],
-                sfreq=d["sfreq"],
-            )
+    for subj, seed in (("s01", 7), ("s02", 11)):
+        make_subject_npz(data_dir / f"{subj}.npz", seed=seed)
     # артефакты
     art = tmp_path / "artifacts" / "runs" / "tiny-seed42"
     art.mkdir(parents=True)

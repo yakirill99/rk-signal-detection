@@ -34,9 +34,11 @@ from degradation.services.store import (
 # .../repo/backend/degradation/sweep/__main__.py → parents[3] = repo
 # data/ живёт рядом с репо (в .gitignore), артефакты — внутри репо (ADR-0002):
 # API ищет их в <repo>/artifacts/runs, значит свип обязан писать туда же.
+# Пути — через Settings (env DEGRADATION_DATA_DIR/DEGRADATION_ARTIFACTS_DIR):
+# единственный источник, чтобы тесты и свип не расходились (ревью, блокер №1).
+from degradation.settings import get_settings
+
 REPO_ROOT = Path(__file__).resolve().parents[3]
-DATA_DIR = REPO_ROOT.parent / "data" / "cache" / "epochs"
-ARTIFACTS_DIR = REPO_ROOT / "artifacts"
 
 
 def load_config(path: Path) -> dict[str, Any]:
@@ -55,6 +57,8 @@ def main(argv: list[str] | None = None) -> int:
 
     cfg_path = Path(args.config)
     config = load_config(cfg_path)
+    settings = get_settings()
+    data_dir, artifacts_dir = settings.data_dir, settings.artifacts_dir
     seed = int(config.get("seed", 42))
     dataset = config.get("dataset", "bnci2014_001")
     decoders = list(config.get("decoders", ["csp_lda", "fbcsp_svm", "mdm", "ts_lr"]))
@@ -67,8 +71,8 @@ def main(argv: list[str] | None = None) -> int:
             float(x) for x in config.get("levels", {}).get(axis, AXES[axis]["levels"])
         ]
 
-    print(f"дата: {DATA_DIR}, датасет: {dataset}, декодеры: {decoders}, оси: {axes}")
-    subjects = load_all_subjects(DATA_DIR, dataset)
+    print(f"дата: {data_dir}, датасет: {dataset}, декодеры: {decoders}, оси: {axes}")
+    subjects = load_all_subjects(data_dir, dataset)
     if not subjects:
         print("кэш пуст; запустите just data")
         return 1
@@ -163,7 +167,7 @@ def main(argv: list[str] | None = None) -> int:
     }
 
     out_dir = (
-        (Path(args.artifacts_dir) if args.artifacts_dir else ARTIFACTS_DIR).resolve()
+        (Path(args.artifacts_dir) if args.artifacts_dir else artifacts_dir).resolve()
         / "runs"
         / str(run_id)
     )

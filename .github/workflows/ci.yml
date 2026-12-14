@@ -24,10 +24,11 @@ jobs:
       - run: uv run pytest tests --cov --cov-report=term
       - name: openapi.json идемпотентен
         run: |
-          uv run python -m degradation.openapi > src_api_openapi.json
-          cd .. && cp frontend/src/api/openapi.json backend/openapi_before.json 2>/dev/null || touch backend/openapi_before.json
-          cd backend && uv run python -m degradation.openapi > openapi_after.json
-          diff openapi_before.json openapi_after.json && echo "openapi stable"
+          # регенерируем в temp и сверяем с закоммиченным эталоном
+          uv run python -m degradation.openapi > /tmp/openapi_now.json
+          diff frontend/src/api/openapi.json /tmp/openapi_now.json \
+            && echo "openapi stable" \
+            || { echo "frontend/src/api/openapi.json устарел: python -m degradation.openapi > frontend/src/api/openapi.json"; exit 1; }
 
   frontend:
     runs-on: ubuntu-latest
@@ -46,7 +47,7 @@ jobs:
           cache-dependency-path: frontend/pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
-      - run: pnpm test
+      - run: pnpm test:coverage
       - run: pnpm build
       - name: schema.d.ts соответствует openapi.json
         run: |

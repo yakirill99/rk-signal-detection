@@ -14,7 +14,7 @@ import pytest
 
 from degradation.core.decoders import make_decoder
 from degradation.core.metrics import metrics_with_ci
-from degradation.core.sweep import degradation_seed
+from degradation.core.sweep import apply_degradation, degradation_seed
 
 GOLDEN_DIR = Path(__file__).parent
 GOLDEN_PATH = GOLDEN_DIR / "metrics_seed42.json"
@@ -35,16 +35,22 @@ def _compute() -> dict[str, object]:
     model.fit(x_tr, y_tr)
     pred = np.asarray(model.predict(x_te))
     m = metrics_with_ci(y_te, pred, n_bootstrap=200, seed=SEED)
-    # деградация A1 на уровне 0 дБ с детерминированным seed
-    from degradation.core.sweep import apply_degradation
 
-    rng = np.random.default_rng(degradation_seed(SEED, SUBJECT, "a1", 0.0))
-    x_deg = apply_degradation(x_te, "a1", 0.0, tuple(str(c) for c in data["ch_names"]), 250.0, rng)
-    pred_deg = np.asarray(model.predict(x_deg))
-    m_deg = metrics_with_ci(y_te, pred_deg, n_bootstrap=200, seed=SEED)
+    def degraded(axis: str, level: float) -> dict[str, float | int]:
+        """Метрики на деградированном тесте с детерминированным seed."""
+        rng = np.random.default_rng(degradation_seed(SEED, SUBJECT, axis, level))
+        x_deg = apply_degradation(
+            x_te, axis, level, tuple(str(c) for c in data["ch_names"]), 250.0, rng
+        )
+        return metrics_with_ci(y_te, np.asarray(model.predict(x_deg)), n_bootstrap=200, seed=SEED)
+
+    # два уровня A1: −5 дБ — плавная деградация (контроль чувствительности),
+    # 0 дБ — коллапс (контроль краевого случая); ревью, вопрос 3:
+    # golden не должен фиксировать только полный коллапс
     return {
         "baseline": m,
-        "a1_0db": m_deg,
+        "a1_-5db": degraded("a1", -5.0),
+        "a1_0db": degraded("a1", 0.0),
     }
 
 
@@ -56,7 +62,7 @@ def test_baseline_golden(pytestconfig: pytest.Config) -> None:
         pytest.skip("golden обновлён")
     assert GOLDEN_PATH.exists(), "golden-файл отсутствует; запустите just golden-update"
     golden = json.loads(GOLDEN_PATH.read_text(encoding="utf-8"))
-    for key in ("baseline", "a1_0db"):
+    for key in ("baseline", "a1_-5db", "a1_0db"):
         for metric, value in golden[key].items():
             assert abs(float(result[key][metric]) - float(value)) <= 1e-6, (
                 f"{key}.{metric}: golden {value} != получено {result[key][metric]}"

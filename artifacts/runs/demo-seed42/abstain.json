@@ -1,0 +1,6922 @@
+{
+  "csp_lda|a1|-10.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.85
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.9
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a1|-5.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.85
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.9
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a1|0.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.85
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.9
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a1|10.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.85
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.749129,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a1|20.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.659722,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.659722,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.659722,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.989583,
+        "n_accepted": 285,
+        "risk": 0.65614,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.972222,
+        "n_accepted": 280,
+        "risk": 0.653571,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.940972,
+        "n_accepted": 271,
+        "risk": 0.649446,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.909722,
+        "n_accepted": 262,
+        "risk": 0.645038,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.857639,
+        "n_accepted": 247,
+        "risk": 0.659919,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.819444,
+        "n_accepted": 236,
+        "risk": 0.652542,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.774306,
+        "n_accepted": 223,
+        "risk": 0.64574,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.71875,
+        "n_accepted": 207,
+        "risk": 0.642512,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.666667,
+        "n_accepted": 192,
+        "risk": 0.635417,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.548611,
+        "n_accepted": 158,
+        "risk": 0.601266,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.40625,
+        "n_accepted": 117,
+        "risk": 0.529915,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a1|5.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.85
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.9
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a2i|10.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.663194,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.663194,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.663194,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.665505,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.982639,
+        "n_accepted": 283,
+        "risk": 0.671378,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.961806,
+        "n_accepted": 277,
+        "risk": 0.66426,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.927083,
+        "n_accepted": 267,
+        "risk": 0.666667,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.899306,
+        "n_accepted": 259,
+        "risk": 0.660232,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.868056,
+        "n_accepted": 250,
+        "risk": 0.652,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.854167,
+        "n_accepted": 246,
+        "risk": 0.646341,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.822917,
+        "n_accepted": 237,
+        "risk": 0.649789,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.788194,
+        "n_accepted": 227,
+        "risk": 0.647577,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.756944,
+        "n_accepted": 218,
+        "risk": 0.633028,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.694444,
+        "n_accepted": 200,
+        "risk": 0.61,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a2i|25.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.85
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.9
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a2i|50.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.993056,
+        "n_accepted": 286,
+        "risk": 0.748252,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.979167,
+        "n_accepted": 282,
+        "risk": 0.751773,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.940972,
+        "n_accepted": 271,
+        "risk": 0.749077,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.885417,
+        "n_accepted": 255,
+        "risk": 0.752941,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.8125,
+        "n_accepted": 234,
+        "risk": 0.760684,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.770833,
+        "n_accepted": 222,
+        "risk": 0.765766,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.722222,
+        "n_accepted": 208,
+        "risk": 0.769231,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.673611,
+        "n_accepted": 194,
+        "risk": 0.773196,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.631944,
+        "n_accepted": 182,
+        "risk": 0.769231,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.555556,
+        "n_accepted": 160,
+        "risk": 0.79375,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.447917,
+        "n_accepted": 129,
+        "risk": 0.775194,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.3125,
+        "n_accepted": 90,
+        "risk": 0.755556,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a2|10.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.743056,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.743056,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.743056,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.743056,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.743056,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.743056,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.743056,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.743056,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.74216,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.993056,
+        "n_accepted": 286,
+        "risk": 0.741259,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.982639,
+        "n_accepted": 283,
+        "risk": 0.738516,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.965278,
+        "n_accepted": 278,
+        "risk": 0.73741,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.951389,
+        "n_accepted": 274,
+        "risk": 0.733577,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.923611,
+        "n_accepted": 266,
+        "risk": 0.725564,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a2|25.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.85
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.9
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a2|50.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.743056,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.743056,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.743056,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.743056,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.743056,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.745645,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.986111,
+        "n_accepted": 284,
+        "risk": 0.742958,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.982639,
+        "n_accepted": 283,
+        "risk": 0.742049,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.979167,
+        "n_accepted": 282,
+        "risk": 0.741135,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.972222,
+        "n_accepted": 280,
+        "risk": 0.739286,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.961806,
+        "n_accepted": 277,
+        "risk": 0.740072,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.930556,
+        "n_accepted": 268,
+        "risk": 0.738806,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.899306,
+        "n_accepted": 259,
+        "risk": 0.72973,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.840278,
+        "n_accepted": 242,
+        "risk": 0.727273,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a3|0.5": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.277778,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.277778,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.979167,
+        "n_accepted": 282,
+        "risk": 0.269504,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.947917,
+        "n_accepted": 273,
+        "risk": 0.25641,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.927083,
+        "n_accepted": 267,
+        "risk": 0.250936,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.878472,
+        "n_accepted": 253,
+        "risk": 0.237154,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.84375,
+        "n_accepted": 243,
+        "risk": 0.234568,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.788194,
+        "n_accepted": 227,
+        "risk": 0.220264,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.732639,
+        "n_accepted": 211,
+        "risk": 0.203791,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.666667,
+        "n_accepted": 192,
+        "risk": 0.192708,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.600694,
+        "n_accepted": 173,
+        "risk": 0.16185,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.538194,
+        "n_accepted": 155,
+        "risk": 0.154839,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.472222,
+        "n_accepted": 136,
+        "risk": 0.139706,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.329861,
+        "n_accepted": 95,
+        "risk": 0.073684,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a3|1.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.263889,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.993056,
+        "n_accepted": 286,
+        "risk": 0.258741,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.986111,
+        "n_accepted": 284,
+        "risk": 0.253521,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.972222,
+        "n_accepted": 280,
+        "risk": 0.253571,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.958333,
+        "n_accepted": 276,
+        "risk": 0.253623,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.902778,
+        "n_accepted": 260,
+        "risk": 0.234615,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.847222,
+        "n_accepted": 244,
+        "risk": 0.213115,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.791667,
+        "n_accepted": 228,
+        "risk": 0.210526,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.743056,
+        "n_accepted": 214,
+        "risk": 0.191589,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.677083,
+        "n_accepted": 195,
+        "risk": 0.174359,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.631944,
+        "n_accepted": 182,
+        "risk": 0.17033,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.555556,
+        "n_accepted": 160,
+        "risk": 0.1375,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.486111,
+        "n_accepted": 140,
+        "risk": 0.128571,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.364583,
+        "n_accepted": 105,
+        "risk": 0.07619,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a3|2.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.239583,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.239583,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.240418,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.986111,
+        "n_accepted": 284,
+        "risk": 0.239437,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.965278,
+        "n_accepted": 278,
+        "risk": 0.230216,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.913194,
+        "n_accepted": 263,
+        "risk": 0.209125,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.885417,
+        "n_accepted": 255,
+        "risk": 0.207843,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.840278,
+        "n_accepted": 242,
+        "risk": 0.202479,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.791667,
+        "n_accepted": 228,
+        "risk": 0.192982,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.725694,
+        "n_accepted": 209,
+        "risk": 0.186603,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.684028,
+        "n_accepted": 197,
+        "risk": 0.172589,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.649306,
+        "n_accepted": 187,
+        "risk": 0.15508,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.59375,
+        "n_accepted": 171,
+        "risk": 0.146199,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.465278,
+        "n_accepted": 134,
+        "risk": 0.11194,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a4|100.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.291667,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.291667,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.989583,
+        "n_accepted": 285,
+        "risk": 0.284211,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.961806,
+        "n_accepted": 277,
+        "risk": 0.277978,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.944444,
+        "n_accepted": 272,
+        "risk": 0.272059,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.899306,
+        "n_accepted": 259,
+        "risk": 0.258687,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.857639,
+        "n_accepted": 247,
+        "risk": 0.246964,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.802083,
+        "n_accepted": 231,
+        "risk": 0.242424,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.732639,
+        "n_accepted": 211,
+        "risk": 0.227488,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.663194,
+        "n_accepted": 191,
+        "risk": 0.204188,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.600694,
+        "n_accepted": 173,
+        "risk": 0.184971,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.541667,
+        "n_accepted": 156,
+        "risk": 0.185897,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.465278,
+        "n_accepted": 134,
+        "risk": 0.141791,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.329861,
+        "n_accepted": 95,
+        "risk": 0.073684,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a4|250.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.305556,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.305556,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.993056,
+        "n_accepted": 286,
+        "risk": 0.304196,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.979167,
+        "n_accepted": 282,
+        "risk": 0.297872,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.958333,
+        "n_accepted": 276,
+        "risk": 0.297101,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.902778,
+        "n_accepted": 260,
+        "risk": 0.280769,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.857639,
+        "n_accepted": 247,
+        "risk": 0.267206,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.815972,
+        "n_accepted": 235,
+        "risk": 0.246809,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.770833,
+        "n_accepted": 222,
+        "risk": 0.247748,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.715278,
+        "n_accepted": 206,
+        "risk": 0.223301,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.663194,
+        "n_accepted": 191,
+        "risk": 0.198953,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.59375,
+        "n_accepted": 171,
+        "risk": 0.157895,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.5,
+        "n_accepted": 144,
+        "risk": 0.131944,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.395833,
+        "n_accepted": 114,
+        "risk": 0.122807,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|a4|500.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.395833,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.395833,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.397213,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.979167,
+        "n_accepted": 282,
+        "risk": 0.397163,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.951389,
+        "n_accepted": 274,
+        "risk": 0.386861,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.899306,
+        "n_accepted": 259,
+        "risk": 0.378378,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.847222,
+        "n_accepted": 244,
+        "risk": 0.364754,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.798611,
+        "n_accepted": 230,
+        "risk": 0.343478,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.763889,
+        "n_accepted": 220,
+        "risk": 0.340909,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.715278,
+        "n_accepted": 206,
+        "risk": 0.325243,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.638889,
+        "n_accepted": 184,
+        "risk": 0.309783,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.5625,
+        "n_accepted": 162,
+        "risk": 0.277778,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.472222,
+        "n_accepted": 136,
+        "risk": 0.242647,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.392361,
+        "n_accepted": 113,
+        "risk": 0.185841,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "csp_lda|baseline|-1.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.284722,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.284722,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.975694,
+        "n_accepted": 281,
+        "risk": 0.281139,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.961806,
+        "n_accepted": 277,
+        "risk": 0.270758,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.927083,
+        "n_accepted": 267,
+        "risk": 0.258427,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.885417,
+        "n_accepted": 255,
+        "risk": 0.239216,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.836806,
+        "n_accepted": 241,
+        "risk": 0.232365,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.784722,
+        "n_accepted": 226,
+        "risk": 0.230088,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.725694,
+        "n_accepted": 209,
+        "risk": 0.215311,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.65625,
+        "n_accepted": 189,
+        "risk": 0.190476,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.600694,
+        "n_accepted": 173,
+        "risk": 0.17341,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.527778,
+        "n_accepted": 152,
+        "risk": 0.157895,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.458333,
+        "n_accepted": 132,
+        "risk": 0.128788,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.322917,
+        "n_accepted": 93,
+        "risk": 0.064516,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "fbcsp_svm|a1|-10.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "fbcsp_svm|a1|-5.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "fbcsp_svm|a1|0.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "fbcsp_svm|a1|10.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.795139,
+        "n_accepted": 229,
+        "risk": 0.724891,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "fbcsp_svm|a1|20.0": {
+    "points": [
+      {
+        "coverage": 0.975694,
+        "n_accepted": 281,
+        "risk": 0.430605,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.885417,
+        "n_accepted": 255,
+        "risk": 0.4,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.711806,
+        "n_accepted": 205,
+        "risk": 0.365854,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.552083,
+        "n_accepted": 159,
+        "risk": 0.320755,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.451389,
+        "n_accepted": 130,
+        "risk": 0.292308,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.381944,
+        "n_accepted": 110,
+        "risk": 0.272727,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.315972,
+        "n_accepted": 91,
+        "risk": 0.21978,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.232639,
+        "n_accepted": 67,
+        "risk": 0.149254,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.190972,
+        "n_accepted": 55,
+        "risk": 0.109091,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.15625,
+        "n_accepted": 45,
+        "risk": 0.088889,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.111111,
+        "n_accepted": 32,
+        "risk": 0.0625,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.069444,
+        "n_accepted": 20,
+        "risk": 0.05,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.038194,
+        "n_accepted": 11,
+        "risk": 0.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.003472,
+        "n_accepted": 1,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.069444,
+      "n_accepted": 20,
+      "risk": 0.05,
+      "tau": 0.85
+    }
+  },
+  "fbcsp_svm|a1|5.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "fbcsp_svm|a2i|10.0": {
+    "points": [
+      {
+        "coverage": 0.836806,
+        "n_accepted": 241,
+        "risk": 0.647303,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.159722,
+        "n_accepted": 46,
+        "risk": 0.195652,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.069444,
+        "n_accepted": 20,
+        "risk": 0.05,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.048611,
+        "n_accepted": 14,
+        "risk": 0.071429,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.03125,
+        "n_accepted": 9,
+        "risk": 0.0,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.020833,
+        "n_accepted": 6,
+        "risk": 0.0,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.010417,
+        "n_accepted": 3,
+        "risk": 0.0,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.003472,
+        "n_accepted": 1,
+        "risk": 0.0,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.069444,
+      "n_accepted": 20,
+      "risk": 0.05,
+      "tau": 0.4
+    }
+  },
+  "fbcsp_svm|a2i|25.0": {
+    "points": [
+      {
+        "coverage": 0.96875,
+        "n_accepted": 279,
+        "risk": 0.831541,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.534722,
+        "n_accepted": 154,
+        "risk": 0.883117,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "fbcsp_svm|a2i|50.0": {
+    "points": [
+      {
+        "coverage": 0.958333,
+        "n_accepted": 276,
+        "risk": 0.782609,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "fbcsp_svm|a2|10.0": {
+    "points": [
+      {
+        "coverage": 0.739583,
+        "n_accepted": 213,
+        "risk": 0.826291,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.024306,
+        "n_accepted": 7,
+        "risk": 0.857143,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.006944,
+        "n_accepted": 2,
+        "risk": 1.0,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.003472,
+        "n_accepted": 1,
+        "risk": 1.0,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.003472,
+        "n_accepted": 1,
+        "risk": 1.0,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "fbcsp_svm|a2|25.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "fbcsp_svm|a2|50.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "fbcsp_svm|a3|0.5": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.40625,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.972222,
+        "n_accepted": 280,
+        "risk": 0.392857,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.951389,
+        "n_accepted": 274,
+        "risk": 0.386861,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.878472,
+        "n_accepted": 253,
+        "risk": 0.371542,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.767361,
+        "n_accepted": 221,
+        "risk": 0.339367,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.642361,
+        "n_accepted": 185,
+        "risk": 0.313514,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.555556,
+        "n_accepted": 160,
+        "risk": 0.29375,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.479167,
+        "n_accepted": 138,
+        "risk": 0.26087,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.357639,
+        "n_accepted": 103,
+        "risk": 0.145631,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.288194,
+        "n_accepted": 83,
+        "risk": 0.156627,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.215278,
+        "n_accepted": 62,
+        "risk": 0.048387,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.152778,
+        "n_accepted": 44,
+        "risk": 0.045455,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.086806,
+        "n_accepted": 25,
+        "risk": 0.04,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.017361,
+        "n_accepted": 5,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.215278,
+      "n_accepted": 62,
+      "risk": 0.048387,
+      "tau": 0.8
+    }
+  },
+  "fbcsp_svm|a3|1.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.409722,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.989583,
+        "n_accepted": 285,
+        "risk": 0.407018,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.961806,
+        "n_accepted": 277,
+        "risk": 0.397112,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.875,
+        "n_accepted": 252,
+        "risk": 0.373016,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.784722,
+        "n_accepted": 226,
+        "risk": 0.362832,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.680556,
+        "n_accepted": 196,
+        "risk": 0.316327,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.576389,
+        "n_accepted": 166,
+        "risk": 0.277108,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.493056,
+        "n_accepted": 142,
+        "risk": 0.232394,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.368056,
+        "n_accepted": 106,
+        "risk": 0.188679,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.288194,
+        "n_accepted": 83,
+        "risk": 0.120482,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.222222,
+        "n_accepted": 64,
+        "risk": 0.046875,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.177083,
+        "n_accepted": 51,
+        "risk": 0.039216,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.107639,
+        "n_accepted": 31,
+        "risk": 0.032258,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.027778,
+        "n_accepted": 8,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.222222,
+      "n_accepted": 64,
+      "risk": 0.046875,
+      "tau": 0.8
+    }
+  },
+  "fbcsp_svm|a3|2.0": {
+    "points": [
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.400697,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.972222,
+        "n_accepted": 280,
+        "risk": 0.4,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.951389,
+        "n_accepted": 274,
+        "risk": 0.390511,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.864583,
+        "n_accepted": 249,
+        "risk": 0.35743,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.777778,
+        "n_accepted": 224,
+        "risk": 0.334821,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.677083,
+        "n_accepted": 195,
+        "risk": 0.333333,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.569444,
+        "n_accepted": 164,
+        "risk": 0.27439,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.465278,
+        "n_accepted": 134,
+        "risk": 0.246269,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.375,
+        "n_accepted": 108,
+        "risk": 0.231481,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.284722,
+        "n_accepted": 82,
+        "risk": 0.182927,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.215278,
+        "n_accepted": 62,
+        "risk": 0.129032,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.145833,
+        "n_accepted": 42,
+        "risk": 0.02381,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.114583,
+        "n_accepted": 33,
+        "risk": 0.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.03125,
+        "n_accepted": 9,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.145833,
+      "n_accepted": 42,
+      "risk": 0.02381,
+      "tau": 0.85
+    }
+  },
+  "fbcsp_svm|a4|100.0": {
+    "points": [
+      {
+        "coverage": 0.989583,
+        "n_accepted": 285,
+        "risk": 0.663158,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.652778,
+        "n_accepted": 188,
+        "risk": 0.531915,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.381944,
+        "n_accepted": 110,
+        "risk": 0.290909,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.333333,
+        "n_accepted": 96,
+        "risk": 0.208333,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.295139,
+        "n_accepted": 85,
+        "risk": 0.164706,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.270833,
+        "n_accepted": 78,
+        "risk": 0.141026,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.236111,
+        "n_accepted": 68,
+        "risk": 0.102941,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.194444,
+        "n_accepted": 56,
+        "risk": 0.071429,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.170139,
+        "n_accepted": 49,
+        "risk": 0.040816,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.138889,
+        "n_accepted": 40,
+        "risk": 0.025,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.104167,
+        "n_accepted": 30,
+        "risk": 0.033333,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.065972,
+        "n_accepted": 19,
+        "risk": 0.052632,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.034722,
+        "n_accepted": 10,
+        "risk": 0.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.003472,
+        "n_accepted": 1,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.170139,
+      "n_accepted": 49,
+      "risk": 0.040816,
+      "tau": 0.7
+    }
+  },
+  "fbcsp_svm|a4|250.0": {
+    "points": [
+      {
+        "coverage": 0.965278,
+        "n_accepted": 278,
+        "risk": 0.543165,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.864583,
+        "n_accepted": 249,
+        "risk": 0.514056,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.725694,
+        "n_accepted": 209,
+        "risk": 0.4689,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.590278,
+        "n_accepted": 170,
+        "risk": 0.4,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.496528,
+        "n_accepted": 143,
+        "risk": 0.363636,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.427083,
+        "n_accepted": 123,
+        "risk": 0.317073,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.375,
+        "n_accepted": 108,
+        "risk": 0.259259,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.34375,
+        "n_accepted": 99,
+        "risk": 0.232323,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.298611,
+        "n_accepted": 86,
+        "risk": 0.197674,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.267361,
+        "n_accepted": 77,
+        "risk": 0.155844,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.243056,
+        "n_accepted": 70,
+        "risk": 0.157143,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.197917,
+        "n_accepted": 57,
+        "risk": 0.087719,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.138889,
+        "n_accepted": 40,
+        "risk": 0.075,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.052083,
+        "n_accepted": 15,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.052083,
+      "n_accepted": 15,
+      "risk": 0.0,
+      "tau": 0.95
+    }
+  },
+  "fbcsp_svm|a4|500.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.732639,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.986111,
+        "n_accepted": 284,
+        "risk": 0.728873,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.899306,
+        "n_accepted": 259,
+        "risk": 0.710425,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.743056,
+        "n_accepted": 214,
+        "risk": 0.654206,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.618056,
+        "n_accepted": 178,
+        "risk": 0.595506,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.534722,
+        "n_accepted": 154,
+        "risk": 0.551948,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.420139,
+        "n_accepted": 121,
+        "risk": 0.454545,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.347222,
+        "n_accepted": 100,
+        "risk": 0.38,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.28125,
+        "n_accepted": 81,
+        "risk": 0.296296,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.1875,
+        "n_accepted": 54,
+        "risk": 0.240741,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.142361,
+        "n_accepted": 41,
+        "risk": 0.243902,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.069444,
+        "n_accepted": 20,
+        "risk": 0.2,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.024306,
+        "n_accepted": 7,
+        "risk": 0.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.003472,
+        "n_accepted": 1,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.024306,
+      "n_accepted": 7,
+      "risk": 0.0,
+      "tau": 0.9
+    }
+  },
+  "fbcsp_svm|baseline|-1.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.413194,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.989583,
+        "n_accepted": 285,
+        "risk": 0.407018,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.947917,
+        "n_accepted": 273,
+        "risk": 0.395604,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.888889,
+        "n_accepted": 256,
+        "risk": 0.382812,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.791667,
+        "n_accepted": 228,
+        "risk": 0.359649,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.684028,
+        "n_accepted": 197,
+        "risk": 0.319797,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.579861,
+        "n_accepted": 167,
+        "risk": 0.275449,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.527778,
+        "n_accepted": 152,
+        "risk": 0.282895,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.416667,
+        "n_accepted": 120,
+        "risk": 0.208333,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.3125,
+        "n_accepted": 90,
+        "risk": 0.144444,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.243056,
+        "n_accepted": 70,
+        "risk": 0.085714,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.180556,
+        "n_accepted": 52,
+        "risk": 0.057692,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.104167,
+        "n_accepted": 30,
+        "risk": 0.033333,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.048611,
+        "n_accepted": 14,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.104167,
+      "n_accepted": 30,
+      "risk": 0.033333,
+      "tau": 0.9
+    }
+  },
+  "mdm|a1|-10.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.85
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.9
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a1|-5.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.85
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.9
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a1|0.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.85
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.9
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a1|10.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.85
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.9
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a1|20.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.680556,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.680556,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.961806,
+        "n_accepted": 277,
+        "risk": 0.67148,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.930556,
+        "n_accepted": 268,
+        "risk": 0.66791,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.871528,
+        "n_accepted": 251,
+        "risk": 0.661355,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.833333,
+        "n_accepted": 240,
+        "risk": 0.654167,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.78125,
+        "n_accepted": 225,
+        "risk": 0.64,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.756944,
+        "n_accepted": 218,
+        "risk": 0.633028,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.743056,
+        "n_accepted": 214,
+        "risk": 0.626168,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.711806,
+        "n_accepted": 205,
+        "risk": 0.614634,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.6875,
+        "n_accepted": 198,
+        "risk": 0.611111,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.663194,
+        "n_accepted": 191,
+        "risk": 0.60733,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.614583,
+        "n_accepted": 177,
+        "risk": 0.59322,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.579861,
+        "n_accepted": 167,
+        "risk": 0.568862,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a1|5.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.85
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.9
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a2i|10.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.420139,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.420139,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.420139,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.420139,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.979167,
+        "n_accepted": 282,
+        "risk": 0.407801,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.940972,
+        "n_accepted": 271,
+        "risk": 0.405904,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.895833,
+        "n_accepted": 258,
+        "risk": 0.395349,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.878472,
+        "n_accepted": 253,
+        "risk": 0.399209,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.791667,
+        "n_accepted": 228,
+        "risk": 0.394737,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.739583,
+        "n_accepted": 213,
+        "risk": 0.384977,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.677083,
+        "n_accepted": 195,
+        "risk": 0.353846,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.583333,
+        "n_accepted": 168,
+        "risk": 0.297619,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.447917,
+        "n_accepted": 129,
+        "risk": 0.224806,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.253472,
+        "n_accepted": 73,
+        "risk": 0.09589,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a2i|25.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.670139,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.670139,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.670139,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.670139,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.982639,
+        "n_accepted": 283,
+        "risk": 0.671378,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.940972,
+        "n_accepted": 271,
+        "risk": 0.664207,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.899306,
+        "n_accepted": 259,
+        "risk": 0.656371,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.836806,
+        "n_accepted": 241,
+        "risk": 0.643154,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.802083,
+        "n_accepted": 231,
+        "risk": 0.636364,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.746528,
+        "n_accepted": 215,
+        "risk": 0.632558,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.697917,
+        "n_accepted": 201,
+        "risk": 0.61194,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.611111,
+        "n_accepted": 176,
+        "risk": 0.579545,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.5,
+        "n_accepted": 144,
+        "risk": 0.506944,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.409722,
+        "n_accepted": 118,
+        "risk": 0.415254,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a2i|50.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.749129,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.986111,
+        "n_accepted": 284,
+        "risk": 0.746479,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.934028,
+        "n_accepted": 269,
+        "risk": 0.732342,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a2|10.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.368056,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.368056,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.993056,
+        "n_accepted": 286,
+        "risk": 0.363636,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.989583,
+        "n_accepted": 285,
+        "risk": 0.361404,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.940972,
+        "n_accepted": 271,
+        "risk": 0.346863,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.871528,
+        "n_accepted": 251,
+        "risk": 0.346614,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.791667,
+        "n_accepted": 228,
+        "risk": 0.320175,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.704861,
+        "n_accepted": 203,
+        "risk": 0.29064,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.649306,
+        "n_accepted": 187,
+        "risk": 0.283422,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.586806,
+        "n_accepted": 169,
+        "risk": 0.236686,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.46875,
+        "n_accepted": 135,
+        "risk": 0.177778,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.34375,
+        "n_accepted": 99,
+        "risk": 0.10101,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.222222,
+        "n_accepted": 64,
+        "risk": 0.046875,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.114583,
+        "n_accepted": 33,
+        "risk": 0.030303,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.222222,
+      "n_accepted": 64,
+      "risk": 0.046875,
+      "tau": 0.9
+    }
+  },
+  "mdm|a2|25.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.541667,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.541667,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.541667,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.541667,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.541667,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.979167,
+        "n_accepted": 282,
+        "risk": 0.539007,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.951389,
+        "n_accepted": 274,
+        "risk": 0.540146,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.916667,
+        "n_accepted": 264,
+        "risk": 0.537879,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.881944,
+        "n_accepted": 254,
+        "risk": 0.535433,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.819444,
+        "n_accepted": 236,
+        "risk": 0.550847,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.770833,
+        "n_accepted": 222,
+        "risk": 0.558559,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.6875,
+        "n_accepted": 198,
+        "risk": 0.530303,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.524306,
+        "n_accepted": 151,
+        "risk": 0.470199,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.149306,
+        "n_accepted": 43,
+        "risk": 0.069767,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a2|50.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.35
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.4
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.45
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.5
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.55
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.6
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.65
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.7
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.75
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.8
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.85
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.9
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.75,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a3|0.5": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.326389,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.326389,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.989583,
+        "n_accepted": 285,
+        "risk": 0.322807,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.972222,
+        "n_accepted": 280,
+        "risk": 0.317857,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.920139,
+        "n_accepted": 265,
+        "risk": 0.301887,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.857639,
+        "n_accepted": 247,
+        "risk": 0.275304,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.802083,
+        "n_accepted": 231,
+        "risk": 0.264069,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.753472,
+        "n_accepted": 217,
+        "risk": 0.239631,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.690972,
+        "n_accepted": 199,
+        "risk": 0.211055,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.621528,
+        "n_accepted": 179,
+        "risk": 0.201117,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.590278,
+        "n_accepted": 170,
+        "risk": 0.2,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.520833,
+        "n_accepted": 150,
+        "risk": 0.173333,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.430556,
+        "n_accepted": 124,
+        "risk": 0.16129,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.336806,
+        "n_accepted": 97,
+        "risk": 0.154639,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a3|1.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.371528,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.369338,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.986111,
+        "n_accepted": 284,
+        "risk": 0.366197,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.96875,
+        "n_accepted": 279,
+        "risk": 0.362007,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.913194,
+        "n_accepted": 263,
+        "risk": 0.346008,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.861111,
+        "n_accepted": 248,
+        "risk": 0.330645,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.802083,
+        "n_accepted": 231,
+        "risk": 0.311688,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.753472,
+        "n_accepted": 217,
+        "risk": 0.304147,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.694444,
+        "n_accepted": 200,
+        "risk": 0.27,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.663194,
+        "n_accepted": 191,
+        "risk": 0.256545,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.618056,
+        "n_accepted": 178,
+        "risk": 0.258427,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.527778,
+        "n_accepted": 152,
+        "risk": 0.230263,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.46875,
+        "n_accepted": 135,
+        "risk": 0.237037,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.368056,
+        "n_accepted": 106,
+        "risk": 0.216981,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a3|2.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.496528,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.496528,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.989583,
+        "n_accepted": 285,
+        "risk": 0.498246,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.961806,
+        "n_accepted": 277,
+        "risk": 0.487365,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.9375,
+        "n_accepted": 270,
+        "risk": 0.477778,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.881944,
+        "n_accepted": 254,
+        "risk": 0.468504,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.826389,
+        "n_accepted": 238,
+        "risk": 0.457983,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.784722,
+        "n_accepted": 226,
+        "risk": 0.460177,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.732639,
+        "n_accepted": 211,
+        "risk": 0.454976,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.694444,
+        "n_accepted": 200,
+        "risk": 0.46,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.642361,
+        "n_accepted": 185,
+        "risk": 0.454054,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.604167,
+        "n_accepted": 174,
+        "risk": 0.45977,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.552083,
+        "n_accepted": 159,
+        "risk": 0.45283,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.489583,
+        "n_accepted": 141,
+        "risk": 0.446809,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a4|100.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.326389,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.326389,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.989583,
+        "n_accepted": 285,
+        "risk": 0.319298,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.979167,
+        "n_accepted": 282,
+        "risk": 0.315603,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.9375,
+        "n_accepted": 270,
+        "risk": 0.296296,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.871528,
+        "n_accepted": 251,
+        "risk": 0.25498,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.8125,
+        "n_accepted": 234,
+        "risk": 0.230769,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.743056,
+        "n_accepted": 214,
+        "risk": 0.205607,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.663194,
+        "n_accepted": 191,
+        "risk": 0.167539,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.614583,
+        "n_accepted": 177,
+        "risk": 0.169492,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.541667,
+        "n_accepted": 156,
+        "risk": 0.141026,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.482639,
+        "n_accepted": 139,
+        "risk": 0.136691,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.402778,
+        "n_accepted": 116,
+        "risk": 0.137931,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.305556,
+        "n_accepted": 88,
+        "risk": 0.125,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "mdm|a4|250.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.270833,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.270833,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.993056,
+        "n_accepted": 286,
+        "risk": 0.269231,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.961806,
+        "n_accepted": 277,
+        "risk": 0.259928,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.90625,
+        "n_accepted": 261,
+        "risk": 0.229885,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.836806,
+        "n_accepted": 241,
+        "risk": 0.215768,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.770833,
+        "n_accepted": 222,
+        "risk": 0.189189,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.711806,
+        "n_accepted": 205,
+        "risk": 0.165854,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.638889,
+        "n_accepted": 184,
+        "risk": 0.13587,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.586806,
+        "n_accepted": 169,
+        "risk": 0.130178,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.513889,
+        "n_accepted": 148,
+        "risk": 0.101351,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.451389,
+        "n_accepted": 130,
+        "risk": 0.061538,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.385417,
+        "n_accepted": 111,
+        "risk": 0.054054,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.309028,
+        "n_accepted": 89,
+        "risk": 0.044944,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.309028,
+      "n_accepted": 89,
+      "risk": 0.044944,
+      "tau": 0.95
+    }
+  },
+  "mdm|a4|500.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.378472,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.378472,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.376307,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.958333,
+        "n_accepted": 276,
+        "risk": 0.358696,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.895833,
+        "n_accepted": 258,
+        "risk": 0.337209,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.784722,
+        "n_accepted": 226,
+        "risk": 0.29646,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.684028,
+        "n_accepted": 197,
+        "risk": 0.263959,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.572917,
+        "n_accepted": 165,
+        "risk": 0.230303,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.506944,
+        "n_accepted": 146,
+        "risk": 0.191781,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.430556,
+        "n_accepted": 124,
+        "risk": 0.16129,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.375,
+        "n_accepted": 108,
+        "risk": 0.12963,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.309028,
+        "n_accepted": 89,
+        "risk": 0.101124,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.225694,
+        "n_accepted": 65,
+        "risk": 0.092308,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.166667,
+        "n_accepted": 48,
+        "risk": 0.041667,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.166667,
+      "n_accepted": 48,
+      "risk": 0.041667,
+      "tau": 0.95
+    }
+  },
+  "mdm|baseline|-1.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.319444,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.319444,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.989583,
+        "n_accepted": 285,
+        "risk": 0.319298,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.96875,
+        "n_accepted": 279,
+        "risk": 0.308244,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.934028,
+        "n_accepted": 269,
+        "risk": 0.297398,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.864583,
+        "n_accepted": 249,
+        "risk": 0.257028,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.805556,
+        "n_accepted": 232,
+        "risk": 0.241379,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.739583,
+        "n_accepted": 213,
+        "risk": 0.220657,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.677083,
+        "n_accepted": 195,
+        "risk": 0.184615,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.628472,
+        "n_accepted": 181,
+        "risk": 0.19337,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.555556,
+        "n_accepted": 160,
+        "risk": 0.15,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.506944,
+        "n_accepted": 146,
+        "risk": 0.143836,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.413194,
+        "n_accepted": 119,
+        "risk": 0.142857,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.329861,
+        "n_accepted": 95,
+        "risk": 0.147368,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "taus": [
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "ts_lr|a1|-10.0": {
+    "points": [
+      {
+        "coverage": 0.975694,
+        "n_accepted": 281,
+        "risk": 0.715302,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.836806,
+        "n_accepted": 241,
+        "risk": 0.697095,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.649306,
+        "n_accepted": 187,
+        "risk": 0.705882,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.486111,
+        "n_accepted": 140,
+        "risk": 0.685714,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.305556,
+        "n_accepted": 88,
+        "risk": 0.647727,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.15625,
+        "n_accepted": 45,
+        "risk": 0.533333,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.111111,
+        "n_accepted": 32,
+        "risk": 0.53125,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.052083,
+        "n_accepted": 15,
+        "risk": 0.466667,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.013889,
+        "n_accepted": 4,
+        "risk": 0.25,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "ts_lr|a1|-5.0": {
+    "points": [
+      {
+        "coverage": 0.96875,
+        "n_accepted": 279,
+        "risk": 0.681004,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.864583,
+        "n_accepted": 249,
+        "risk": 0.674699,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.704861,
+        "n_accepted": 203,
+        "risk": 0.674877,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.545139,
+        "n_accepted": 157,
+        "risk": 0.66879,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.364583,
+        "n_accepted": 105,
+        "risk": 0.657143,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.256944,
+        "n_accepted": 74,
+        "risk": 0.702703,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.166667,
+        "n_accepted": 48,
+        "risk": 0.645833,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.097222,
+        "n_accepted": 28,
+        "risk": 0.571429,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.059028,
+        "n_accepted": 17,
+        "risk": 0.470588,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.03125,
+        "n_accepted": 9,
+        "risk": 0.333333,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.017361,
+        "n_accepted": 5,
+        "risk": 0.4,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.006944,
+        "n_accepted": 2,
+        "risk": 0.5,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.003472,
+        "n_accepted": 1,
+        "risk": 0.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.003472,
+      "n_accepted": 1,
+      "risk": 0.0,
+      "tau": 0.9
+    }
+  },
+  "ts_lr|a1|0.0": {
+    "points": [
+      {
+        "coverage": 0.982639,
+        "n_accepted": 283,
+        "risk": 0.561837,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.888889,
+        "n_accepted": 256,
+        "risk": 0.5625,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.736111,
+        "n_accepted": 212,
+        "risk": 0.537736,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.572917,
+        "n_accepted": 165,
+        "risk": 0.509091,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.430556,
+        "n_accepted": 124,
+        "risk": 0.540323,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.284722,
+        "n_accepted": 82,
+        "risk": 0.47561,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.190972,
+        "n_accepted": 55,
+        "risk": 0.454545,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.128472,
+        "n_accepted": 37,
+        "risk": 0.405405,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.090278,
+        "n_accepted": 26,
+        "risk": 0.346154,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.048611,
+        "n_accepted": 14,
+        "risk": 0.357143,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.013889,
+        "n_accepted": 4,
+        "risk": 0.25,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.006944,
+        "n_accepted": 2,
+        "risk": 0.5,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.003472,
+        "n_accepted": 1,
+        "risk": 0.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.003472,
+      "n_accepted": 1,
+      "risk": 0.0,
+      "tau": 0.9
+    }
+  },
+  "ts_lr|a1|10.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.319444,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.96875,
+        "n_accepted": 279,
+        "risk": 0.315412,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.916667,
+        "n_accepted": 264,
+        "risk": 0.314394,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.819444,
+        "n_accepted": 236,
+        "risk": 0.288136,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.6875,
+        "n_accepted": 198,
+        "risk": 0.252525,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.552083,
+        "n_accepted": 159,
+        "risk": 0.194969,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.461806,
+        "n_accepted": 133,
+        "risk": 0.180451,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.357639,
+        "n_accepted": 103,
+        "risk": 0.15534,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.277778,
+        "n_accepted": 80,
+        "risk": 0.1375,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.197917,
+        "n_accepted": 57,
+        "risk": 0.087719,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.107639,
+        "n_accepted": 31,
+        "risk": 0.096774,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0625,
+        "n_accepted": 18,
+        "risk": 0.055556,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.024306,
+        "n_accepted": 7,
+        "risk": 0.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.020833,
+        "n_accepted": 6,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.024306,
+      "n_accepted": 7,
+      "risk": 0.0,
+      "tau": 0.9
+    }
+  },
+  "ts_lr|a1|20.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.232639,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.229965,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.979167,
+        "n_accepted": 282,
+        "risk": 0.216312,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.954861,
+        "n_accepted": 275,
+        "risk": 0.210909,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.864583,
+        "n_accepted": 249,
+        "risk": 0.188755,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.767361,
+        "n_accepted": 221,
+        "risk": 0.149321,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.684028,
+        "n_accepted": 197,
+        "risk": 0.137056,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.625,
+        "n_accepted": 180,
+        "risk": 0.105556,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.548611,
+        "n_accepted": 158,
+        "risk": 0.101266,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.475694,
+        "n_accepted": 137,
+        "risk": 0.094891,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.409722,
+        "n_accepted": 118,
+        "risk": 0.050847,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.305556,
+        "n_accepted": 88,
+        "risk": 0.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.236111,
+        "n_accepted": 68,
+        "risk": 0.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.097222,
+        "n_accepted": 28,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.305556,
+      "n_accepted": 88,
+      "risk": 0.0,
+      "tau": 0.85
+    }
+  },
+  "ts_lr|a1|5.0": {
+    "points": [
+      {
+        "coverage": 0.982639,
+        "n_accepted": 283,
+        "risk": 0.469965,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.923611,
+        "n_accepted": 266,
+        "risk": 0.454887,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.798611,
+        "n_accepted": 230,
+        "risk": 0.395652,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.638889,
+        "n_accepted": 184,
+        "risk": 0.353261,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.513889,
+        "n_accepted": 148,
+        "risk": 0.344595,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.420139,
+        "n_accepted": 121,
+        "risk": 0.31405,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.333333,
+        "n_accepted": 96,
+        "risk": 0.25,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.246528,
+        "n_accepted": 71,
+        "risk": 0.239437,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.166667,
+        "n_accepted": 48,
+        "risk": 0.208333,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.107639,
+        "n_accepted": 31,
+        "risk": 0.290323,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.048611,
+        "n_accepted": 14,
+        "risk": 0.214286,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.020833,
+        "n_accepted": 6,
+        "risk": 0.166667,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.013889,
+        "n_accepted": 4,
+        "risk": 0.25,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "ts_lr|a2i|10.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.263889,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.993056,
+        "n_accepted": 286,
+        "risk": 0.258741,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.96875,
+        "n_accepted": 279,
+        "risk": 0.243728,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.934028,
+        "n_accepted": 269,
+        "risk": 0.230483,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.881944,
+        "n_accepted": 254,
+        "risk": 0.220472,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.777778,
+        "n_accepted": 224,
+        "risk": 0.183036,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.756944,
+        "n_accepted": 218,
+        "risk": 0.174312,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.6875,
+        "n_accepted": 198,
+        "risk": 0.151515,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.604167,
+        "n_accepted": 174,
+        "risk": 0.114943,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.517361,
+        "n_accepted": 149,
+        "risk": 0.080537,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.454861,
+        "n_accepted": 131,
+        "risk": 0.038168,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.368056,
+        "n_accepted": 106,
+        "risk": 0.028302,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.284722,
+        "n_accepted": 82,
+        "risk": 0.02439,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.184028,
+        "n_accepted": 53,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.454861,
+      "n_accepted": 131,
+      "risk": 0.038168,
+      "tau": 0.8
+    }
+  },
+  "ts_lr|a2i|25.0": {
+    "points": [
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.337979,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.982639,
+        "n_accepted": 283,
+        "risk": 0.335689,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.944444,
+        "n_accepted": 272,
+        "risk": 0.323529,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.847222,
+        "n_accepted": 244,
+        "risk": 0.295082,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.767361,
+        "n_accepted": 221,
+        "risk": 0.262443,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.649306,
+        "n_accepted": 187,
+        "risk": 0.203209,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.545139,
+        "n_accepted": 157,
+        "risk": 0.159236,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.479167,
+        "n_accepted": 138,
+        "risk": 0.108696,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.392361,
+        "n_accepted": 113,
+        "risk": 0.115044,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.326389,
+        "n_accepted": 94,
+        "risk": 0.085106,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.260417,
+        "n_accepted": 75,
+        "risk": 0.066667,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.170139,
+        "n_accepted": 49,
+        "risk": 0.040816,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.111111,
+        "n_accepted": 32,
+        "risk": 0.03125,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.045139,
+        "n_accepted": 13,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.170139,
+      "n_accepted": 49,
+      "risk": 0.040816,
+      "tau": 0.85
+    }
+  },
+  "ts_lr|a2i|50.0": {
+    "points": [
+      {
+        "coverage": 0.989583,
+        "n_accepted": 285,
+        "risk": 0.315789,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.961806,
+        "n_accepted": 277,
+        "risk": 0.303249,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.892361,
+        "n_accepted": 257,
+        "risk": 0.276265,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.777778,
+        "n_accepted": 224,
+        "risk": 0.227679,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.635417,
+        "n_accepted": 183,
+        "risk": 0.202186,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.513889,
+        "n_accepted": 148,
+        "risk": 0.195946,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.413194,
+        "n_accepted": 119,
+        "risk": 0.151261,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.302083,
+        "n_accepted": 87,
+        "risk": 0.091954,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.229167,
+        "n_accepted": 66,
+        "risk": 0.075758,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.149306,
+        "n_accepted": 43,
+        "risk": 0.046512,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.100694,
+        "n_accepted": 29,
+        "risk": 0.068966,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.0625,
+        "n_accepted": 18,
+        "risk": 0.055556,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.017361,
+        "n_accepted": 5,
+        "risk": 0.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.0,
+        "n_accepted": 0,
+        "risk": 1.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.149306,
+      "n_accepted": 43,
+      "risk": 0.046512,
+      "tau": 0.75
+    }
+  },
+  "ts_lr|a2|10.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.21875,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.993056,
+        "n_accepted": 286,
+        "risk": 0.216783,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.986111,
+        "n_accepted": 284,
+        "risk": 0.211268,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.934028,
+        "n_accepted": 269,
+        "risk": 0.208178,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.850694,
+        "n_accepted": 245,
+        "risk": 0.183673,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.791667,
+        "n_accepted": 228,
+        "risk": 0.157895,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.715278,
+        "n_accepted": 206,
+        "risk": 0.126214,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.638889,
+        "n_accepted": 184,
+        "risk": 0.108696,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.59375,
+        "n_accepted": 171,
+        "risk": 0.099415,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.527778,
+        "n_accepted": 152,
+        "risk": 0.085526,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.461806,
+        "n_accepted": 133,
+        "risk": 0.075188,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.392361,
+        "n_accepted": 113,
+        "risk": 0.079646,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.263889,
+        "n_accepted": 76,
+        "risk": 0.026316,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.135417,
+        "n_accepted": 39,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.263889,
+      "n_accepted": 76,
+      "risk": 0.026316,
+      "tau": 0.9
+    }
+  },
+  "ts_lr|a2|25.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.253472,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.989583,
+        "n_accepted": 285,
+        "risk": 0.249123,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.972222,
+        "n_accepted": 280,
+        "risk": 0.242857,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.913194,
+        "n_accepted": 263,
+        "risk": 0.220532,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.826389,
+        "n_accepted": 238,
+        "risk": 0.189076,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.763889,
+        "n_accepted": 220,
+        "risk": 0.163636,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.666667,
+        "n_accepted": 192,
+        "risk": 0.125,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.597222,
+        "n_accepted": 172,
+        "risk": 0.098837,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.520833,
+        "n_accepted": 150,
+        "risk": 0.08,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.4375,
+        "n_accepted": 126,
+        "risk": 0.063492,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.347222,
+        "n_accepted": 100,
+        "risk": 0.05,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.267361,
+        "n_accepted": 77,
+        "risk": 0.051948,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.173611,
+        "n_accepted": 50,
+        "risk": 0.04,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.09375,
+        "n_accepted": 27,
+        "risk": 0.037037,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.347222,
+      "n_accepted": 100,
+      "risk": 0.05,
+      "tau": 0.8
+    }
+  },
+  "ts_lr|a2|50.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.277778,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.972222,
+        "n_accepted": 280,
+        "risk": 0.264286,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.90625,
+        "n_accepted": 261,
+        "risk": 0.256705,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.795139,
+        "n_accepted": 229,
+        "risk": 0.240175,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.673611,
+        "n_accepted": 194,
+        "risk": 0.190722,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.576389,
+        "n_accepted": 166,
+        "risk": 0.13253,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.454861,
+        "n_accepted": 131,
+        "risk": 0.099237,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.361111,
+        "n_accepted": 104,
+        "risk": 0.057692,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.284722,
+        "n_accepted": 82,
+        "risk": 0.04878,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.225694,
+        "n_accepted": 65,
+        "risk": 0.046154,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.159722,
+        "n_accepted": 46,
+        "risk": 0.043478,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.104167,
+        "n_accepted": 30,
+        "risk": 0.0,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.055556,
+        "n_accepted": 16,
+        "risk": 0.0,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.024306,
+        "n_accepted": 7,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.284722,
+      "n_accepted": 82,
+      "risk": 0.04878,
+      "tau": 0.7
+    }
+  },
+  "ts_lr|a3|0.5": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.194444,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.194444,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.986111,
+        "n_accepted": 284,
+        "risk": 0.197183,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.961806,
+        "n_accepted": 277,
+        "risk": 0.191336,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.909722,
+        "n_accepted": 262,
+        "risk": 0.179389,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.84375,
+        "n_accepted": 243,
+        "risk": 0.156379,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.791667,
+        "n_accepted": 228,
+        "risk": 0.140351,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.722222,
+        "n_accepted": 208,
+        "risk": 0.115385,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.65625,
+        "n_accepted": 189,
+        "risk": 0.084656,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.565972,
+        "n_accepted": 163,
+        "risk": 0.042945,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.520833,
+        "n_accepted": 150,
+        "risk": 0.04,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.451389,
+        "n_accepted": 130,
+        "risk": 0.007692,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.350694,
+        "n_accepted": 101,
+        "risk": 0.009901,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.236111,
+        "n_accepted": 68,
+        "risk": 0.014706,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.565972,
+      "n_accepted": 163,
+      "risk": 0.042945,
+      "tau": 0.75
+    }
+  },
+  "ts_lr|a3|1.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.208333,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.209059,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.989583,
+        "n_accepted": 285,
+        "risk": 0.203509,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.951389,
+        "n_accepted": 274,
+        "risk": 0.193431,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.913194,
+        "n_accepted": 263,
+        "risk": 0.18251,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.84375,
+        "n_accepted": 243,
+        "risk": 0.160494,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.784722,
+        "n_accepted": 226,
+        "risk": 0.137168,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.725694,
+        "n_accepted": 209,
+        "risk": 0.119617,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.649306,
+        "n_accepted": 187,
+        "risk": 0.096257,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.5625,
+        "n_accepted": 162,
+        "risk": 0.04321,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.524306,
+        "n_accepted": 151,
+        "risk": 0.033113,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.451389,
+        "n_accepted": 130,
+        "risk": 0.007692,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.350694,
+        "n_accepted": 101,
+        "risk": 0.009901,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.225694,
+        "n_accepted": 65,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.5625,
+      "n_accepted": 162,
+      "risk": 0.04321,
+      "tau": 0.75
+    }
+  },
+  "ts_lr|a3|2.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.253472,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.250871,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.993056,
+        "n_accepted": 286,
+        "risk": 0.248252,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.958333,
+        "n_accepted": 276,
+        "risk": 0.228261,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.878472,
+        "n_accepted": 253,
+        "risk": 0.201581,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.8125,
+        "n_accepted": 234,
+        "risk": 0.17094,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.774306,
+        "n_accepted": 223,
+        "risk": 0.161435,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.711806,
+        "n_accepted": 205,
+        "risk": 0.141463,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.638889,
+        "n_accepted": 184,
+        "risk": 0.103261,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.579861,
+        "n_accepted": 167,
+        "risk": 0.071856,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.506944,
+        "n_accepted": 146,
+        "risk": 0.034247,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.413194,
+        "n_accepted": 119,
+        "risk": 0.008403,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.326389,
+        "n_accepted": 94,
+        "risk": 0.010638,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.208333,
+        "n_accepted": 60,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.506944,
+      "n_accepted": 146,
+      "risk": 0.034247,
+      "tau": 0.8
+    }
+  },
+  "ts_lr|a4|100.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.232639,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.232639,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.986111,
+        "n_accepted": 284,
+        "risk": 0.225352,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.944444,
+        "n_accepted": 272,
+        "risk": 0.213235,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.888889,
+        "n_accepted": 256,
+        "risk": 0.191406,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.819444,
+        "n_accepted": 236,
+        "risk": 0.169492,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.770833,
+        "n_accepted": 222,
+        "risk": 0.13964,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.711806,
+        "n_accepted": 205,
+        "risk": 0.117073,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.645833,
+        "n_accepted": 186,
+        "risk": 0.091398,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.579861,
+        "n_accepted": 167,
+        "risk": 0.047904,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.5,
+        "n_accepted": 144,
+        "risk": 0.034722,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.4375,
+        "n_accepted": 126,
+        "risk": 0.015873,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.340278,
+        "n_accepted": 98,
+        "risk": 0.010204,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.225694,
+        "n_accepted": 65,
+        "risk": 0.0,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.579861,
+      "n_accepted": 167,
+      "risk": 0.047904,
+      "tau": 0.75
+    }
+  },
+  "ts_lr|a4|250.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.225694,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.225694,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.993056,
+        "n_accepted": 286,
+        "risk": 0.223776,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.965278,
+        "n_accepted": 278,
+        "risk": 0.215827,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.923611,
+        "n_accepted": 266,
+        "risk": 0.199248,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.864583,
+        "n_accepted": 249,
+        "risk": 0.184739,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.798611,
+        "n_accepted": 230,
+        "risk": 0.173913,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.760417,
+        "n_accepted": 219,
+        "risk": 0.159817,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.694444,
+        "n_accepted": 200,
+        "risk": 0.125,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.618056,
+        "n_accepted": 178,
+        "risk": 0.08427,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.569444,
+        "n_accepted": 164,
+        "risk": 0.067073,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.472222,
+        "n_accepted": 136,
+        "risk": 0.058824,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.375,
+        "n_accepted": 108,
+        "risk": 0.027778,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.246528,
+        "n_accepted": 71,
+        "risk": 0.014085,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.375,
+      "n_accepted": 108,
+      "risk": 0.027778,
+      "tau": 0.9
+    }
+  },
+  "ts_lr|a4|500.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.319444,
+        "tau": 0.3
+      },
+      {
+        "coverage": 0.996528,
+        "n_accepted": 287,
+        "risk": 0.317073,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.975694,
+        "n_accepted": 281,
+        "risk": 0.316726,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.940972,
+        "n_accepted": 271,
+        "risk": 0.306273,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.895833,
+        "n_accepted": 258,
+        "risk": 0.294574,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.795139,
+        "n_accepted": 229,
+        "risk": 0.275109,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.75,
+        "n_accepted": 216,
+        "risk": 0.259259,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.677083,
+        "n_accepted": 195,
+        "risk": 0.210256,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.625,
+        "n_accepted": 180,
+        "risk": 0.177778,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.538194,
+        "n_accepted": 155,
+        "risk": 0.154839,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.482639,
+        "n_accepted": 139,
+        "risk": 0.136691,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.413194,
+        "n_accepted": 119,
+        "risk": 0.109244,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.347222,
+        "n_accepted": 100,
+        "risk": 0.09,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.222222,
+        "n_accepted": 64,
+        "risk": 0.09375,
+        "tau": 0.95
+      }
+    ],
+    "working_point": null
+  },
+  "ts_lr|baseline|-1.0": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.197917,
+        "tau": 0.3
+      },
+      {
+        "coverage": 1.0,
+        "n_accepted": 288,
+        "risk": 0.197917,
+        "tau": 0.35
+      },
+      {
+        "coverage": 0.979167,
+        "n_accepted": 282,
+        "risk": 0.198582,
+        "tau": 0.4
+      },
+      {
+        "coverage": 0.961806,
+        "n_accepted": 277,
+        "risk": 0.194946,
+        "tau": 0.45
+      },
+      {
+        "coverage": 0.913194,
+        "n_accepted": 263,
+        "risk": 0.18251,
+        "tau": 0.5
+      },
+      {
+        "coverage": 0.836806,
+        "n_accepted": 241,
+        "risk": 0.149378,
+        "tau": 0.55
+      },
+      {
+        "coverage": 0.784722,
+        "n_accepted": 226,
+        "risk": 0.137168,
+        "tau": 0.6
+      },
+      {
+        "coverage": 0.711806,
+        "n_accepted": 205,
+        "risk": 0.102439,
+        "tau": 0.65
+      },
+      {
+        "coverage": 0.649306,
+        "n_accepted": 187,
+        "risk": 0.085561,
+        "tau": 0.7
+      },
+      {
+        "coverage": 0.565972,
+        "n_accepted": 163,
+        "risk": 0.042945,
+        "tau": 0.75
+      },
+      {
+        "coverage": 0.520833,
+        "n_accepted": 150,
+        "risk": 0.04,
+        "tau": 0.8
+      },
+      {
+        "coverage": 0.444444,
+        "n_accepted": 128,
+        "risk": 0.007812,
+        "tau": 0.85
+      },
+      {
+        "coverage": 0.350694,
+        "n_accepted": 101,
+        "risk": 0.009901,
+        "tau": 0.9
+      },
+      {
+        "coverage": 0.232639,
+        "n_accepted": 67,
+        "risk": 0.014925,
+        "tau": 0.95
+      }
+    ],
+    "working_point": {
+      "coverage": 0.565972,
+      "n_accepted": 163,
+      "risk": 0.042945,
+      "tau": 0.75
+    }
+  }
+}

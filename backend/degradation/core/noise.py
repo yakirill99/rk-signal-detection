@@ -52,8 +52,23 @@ def _add_noise(
     band: tuple[float, float],
     synth: Callable[[np.random.Generator, tuple[int, ...]], np.ndarray],
 ) -> np.ndarray:
-    """Общий каркас: сгенерировать шум, измерить мощность в полосе, отмасштабировать."""
+    """Общий каркас: сгенерировать шум, измерить мощность в полосе, отмасштабировать.
+
+    Шум ограничивается полосой band перед масштабированием (ревью, вопрос 3):
+    кэш-сигнал уже препроцессирован в полосу (≈98 % мощности в 8–30 Гц),
+    широкополосный шум с калибровкой «в полосе» выливал 82 % энергии вне
+    полосы, где нет сигнала, и задавливал CSP-признаки при формально
+    корректном SNR — деградация была артефактом модели шума, а не свойством
+    MI-BCI. Полосовой шум — честная модель наводки: помеха живёт там же,
+    где и полезный сигнал.
+    """
     noise = synth(rng, x.shape)
+    # ограничить шум полосой (zero-phase, форма сохраняется)
+    lo, hi = band
+    if hi >= sfreq / 2:
+        hi = sfreq / 2 - 0.5
+    sos = signal.butter(4, [lo, hi], btype="bandpass", fs=sfreq, output="sos")
+    noise = signal.sosfiltfilt(sos, noise, axis=-1)
     noise = noise.astype(x.dtype, copy=False)
     p_sig_band = _bandpower(x, sfreq, band)
     p_noise_band = _bandpower(noise, sfreq, band)

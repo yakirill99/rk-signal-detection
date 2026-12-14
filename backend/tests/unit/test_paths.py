@@ -9,23 +9,24 @@ from pathlib import Path
 
 from degradation.settings import Settings
 
+BACKEND_ROOT = Path(__file__).resolve().parents[2]
+
 
 def test_artifacts_paths_consistent() -> None:
-    """sweep.ARTIFACTS_DIR == settings.artifacts_dir == <repo>/artifacts."""
-    from degradation.sweep.__main__ import ARTIFACTS_DIR
-
-    settings = Settings()
-    assert ARTIFACTS_DIR.resolve() == settings.artifacts_dir.resolve(), (
-        f"свип пишет в {ARTIFACTS_DIR}, API читает из {settings.artifacts_dir}; "
-        "прогон не будет виден в демо"
-    )
+    """settings — единственный источник: и свип, и API берут пути из него."""
+    s = Settings()
+    # свип берёт пути из Settings, а не из модульных констант
+    src = (BACKEND_ROOT / "degradation" / "sweep" / "__main__.py").read_text(encoding="utf-8")
+    assert "get_settings()" in src, "свип должен брать пути из Settings, а не из констант"
+    assert "settings.artifacts_dir" in src
+    # Settings по умолчанию указывает внутрь репозитория (артефакты коммитим)
+    assert s.artifacts_dir == BACKEND_ROOT.parent / "artifacts"
 
 
 def test_data_dir_is_outside_repo() -> None:
     """Данные (1.8 ГБ) не должны попадать внутрь репозитория: рядом с ним."""
-    from degradation.sweep.__main__ import DATA_DIR
-
-    repo_root = Path(__file__).resolve().parents[3]
-    assert repo_root not in DATA_DIR.resolve().parents, (
-        f"data/ внутри репозитория ({DATA_DIR}) — испортит git"
+    s = Settings()
+    repo_root = BACKEND_ROOT.parent
+    assert repo_root not in s.data_dir.resolve().parents, (
+        f"data/ внутри репозитория ({s.data_dir}) — испортит git"
     )

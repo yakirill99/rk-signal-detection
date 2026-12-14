@@ -77,4 +77,6 @@ markers = [
 source = ["degradation/core"]
 
 [tool.coverage.report]
-fail_under = 0
+# NFR-9: покрытие core ≥ 85% (сейчас 92%; sweep/__main__ покрыт
+# интеграционным тестом на синтетике, поэтому выше порога с запасом)
+fail_under = 85

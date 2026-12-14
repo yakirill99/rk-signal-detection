@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-12-14T13:38:40+00:00",
+  "elapsed_sec": 754.25,
+  "failure_points": {
+    "a1": {
+      "csp_lda": 0.0,
+      "fbcsp_svm": 0.0,
+      "mdm": 0.0,
+      "ts_lr": 0.0
+    },
+    "a2": {
+      "csp_lda": 10.0,
+      "fbcsp_svm": 10.0,
+      "mdm": 25.0,
+      "ts_lr": 50.0
+    },
+    "a2i": {
+      "csp_lda": 10.0,
+      "fbcsp_svm": 10.0,
+      "mdm": 25.0,
+      "ts_lr": 50.0
+    },
+    "a3": {
+      "csp_lda": null,
+      "fbcsp_svm": null,
+      "mdm": 2.0,
+      "ts_lr": null
+    },
+    "a4": {
+      "csp_lda": 500.0,
+      "fbcsp_svm": 100.0,
+      "mdm": null,
+      "ts_lr": 500.0
+    }
+  },
+  "git_sha": "dce9e57",
+  "n_cells": 684,
+  "run_id": "demo-seed42"
+}

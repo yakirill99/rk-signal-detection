@@ -4,761 +4,761 @@
  */
 
 export interface paths {
-  "/api/health": {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    "/api/health": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Health */
+        get: operations["health_api_health_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
     };
-    /** Health */
-    get: operations["health_api_health_get"];
-    put?: never;
-    post?: never;
-    delete?: never;
-    options?: never;
-    head?: never;
-    patch?: never;
-    trace?: never;
-  };
-  "/api/meta": {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    "/api/meta": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Meta */
+        get: operations["meta_api_meta_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
     };
-    /** Meta */
-    get: operations["meta_api_meta_get"];
-    put?: never;
-    post?: never;
-    delete?: never;
-    options?: never;
-    head?: never;
-    patch?: never;
-    trace?: never;
-  };
-  "/api/preview": {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    "/api/preview": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Preview
+         * @description POST /api/preview: деградированный триал + вероятности до/после (FR-2.2).
+         *
+         *     Никакого fit в запросе: модель берётся из LRU-кэша (NFR-3 ≤ 150 мс).
+         */
+        post: operations["preview_api_preview_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
     };
-    get?: never;
-    put?: never;
-    /**
-     * Preview
-     * @description POST /api/preview: деградированный триал + вероятности до/после (FR-2.2).
-     *
-     *     Никакого fit в запросе: модель берётся из LRU-кэша (NFR-3 ≤ 150 мс).
-     */
-    post: operations["preview_api_preview_post"];
-    delete?: never;
-    options?: never;
-    head?: never;
-    patch?: never;
-    trace?: never;
-  };
-  "/api/runs": {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    "/api/runs": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Runs */
+        get: operations["runs_api_runs_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
     };
-    /** Runs */
-    get: operations["runs_api_runs_get"];
-    put?: never;
-    post?: never;
-    delete?: never;
-    options?: never;
-    head?: never;
-    patch?: never;
-    trace?: never;
-  };
-  "/api/runs/{run_id}/abstain": {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    "/api/runs/{run_id}/abstain": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Run Abstain */
+        get: operations["run_abstain_api_runs__run_id__abstain_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
     };
-    /** Run Abstain */
-    get: operations["run_abstain_api_runs__run_id__abstain_get"];
-    put?: never;
-    post?: never;
-    delete?: never;
-    options?: never;
-    head?: never;
-    patch?: never;
-    trace?: never;
-  };
-  "/api/runs/{run_id}/channels": {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    "/api/runs/{run_id}/channels": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Run Channels */
+        get: operations["run_channels_api_runs__run_id__channels_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
     };
-    /** Run Channels */
-    get: operations["run_channels_api_runs__run_id__channels_get"];
-    put?: never;
-    post?: never;
-    delete?: never;
-    options?: never;
-    head?: never;
-    patch?: never;
-    trace?: never;
-  };
-  "/api/runs/{run_id}/curves": {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    "/api/runs/{run_id}/curves": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Run Curves */
+        get: operations["run_curves_api_runs__run_id__curves_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
     };
-    /** Run Curves */
-    get: operations["run_curves_api_runs__run_id__curves_get"];
-    put?: never;
-    post?: never;
-    delete?: never;
-    options?: never;
-    head?: never;
-    patch?: never;
-    trace?: never;
-  };
-  "/api/runs/{run_id}/export": {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    "/api/runs/{run_id}/export": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Run Export
+         * @description Экспорт прогона: конфиг + сводка одним файлом (FR-7.4).
+         */
+        get: operations["run_export_api_runs__run_id__export_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
     };
-    /**
-     * Run Export
-     * @description Экспорт прогона: конфиг + сводка одним файлом (FR-7.4).
-     */
-    get: operations["run_export_api_runs__run_id__export_get"];
-    put?: never;
-    post?: never;
-    delete?: never;
-    options?: never;
-    head?: never;
-    patch?: never;
-    trace?: never;
-  };
-  "/api/runs/{run_id}/per_subject": {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    "/api/runs/{run_id}/per_subject": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Run Per Subject */
+        get: operations["run_per_subject_api_runs__run_id__per_subject_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
     };
-    /** Run Per Subject */
-    get: operations["run_per_subject_api_runs__run_id__per_subject_get"];
-    put?: never;
-    post?: never;
-    delete?: never;
-    options?: never;
-    head?: never;
-    patch?: never;
-    trace?: never;
-  };
-  "/api/runs/{run_id}/summary": {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    "/api/runs/{run_id}/summary": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Run Summary */
+        get: operations["run_summary_api_runs__run_id__summary_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
     };
-    /** Run Summary */
-    get: operations["run_summary_api_runs__run_id__summary_get"];
-    put?: never;
-    post?: never;
-    delete?: never;
-    options?: never;
-    head?: never;
-    patch?: never;
-    trace?: never;
-  };
-  "/api/runs/{run_id}/trials": {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    "/api/runs/{run_id}/trials": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Run Trials
+         * @description Список тестовых триалов: индексы, метки, предсказания обученной модели.
+         */
+        get: operations["run_trials_api_runs__run_id__trials_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
     };
-    /**
-     * Run Trials
-     * @description Список тестовых триалов: индексы, метки, предсказания обученной модели.
-     */
-    get: operations["run_trials_api_runs__run_id__trials_get"];
-    put?: never;
-    post?: never;
-    delete?: never;
-    options?: never;
-    head?: never;
-    patch?: never;
-    trace?: never;
-  };
 }
 export type webhooks = Record<string, never>;
 export interface components {
-  schemas: {
-    /** Abstain */
-    Abstain: {
-      /** Run Id */
-      run_id: string;
-      /**
-       * Series
-       * @description ключ: decoder|axis|level
-       */
-      series: {
-        [key: string]: components["schemas"]["AbstainSeries"];
-      };
-      /** Taus */
-      taus: number[];
-    };
-    /** AbstainPoint */
-    AbstainPoint: {
-      /** Coverage */
-      coverage: number;
-      /** N Accepted */
-      n_accepted: number;
-      /** Risk */
-      risk: number;
-      /** Tau */
-      tau: number;
-    };
-    /** AbstainSeries */
-    AbstainSeries: {
-      /** Points */
-      points: components["schemas"]["AbstainPoint"][];
-      working_point: components["schemas"]["AbstainPoint"] | null;
-    };
-    /** ChannelImportance */
-    ChannelImportance: {
-      /** Decoder */
-      decoder: string;
-      /** Per Subject */
-      per_subject: {
-        [key: string]: {
-          [key: string]: unknown;
+    schemas: {
+        /** Abstain */
+        Abstain: {
+            /** Run Id */
+            run_id: string;
+            /**
+             * Series
+             * @description ключ: decoder|axis|level
+             */
+            series: {
+                [key: string]: components["schemas"]["AbstainSeries"];
+            };
+            /** Taus */
+            taus: number[];
         };
-      };
-      /** Run Id */
-      run_id: string;
-      /** Top5 */
-      top5: {
-        [key: string]: unknown;
-      }[];
-    };
-    /** Curves */
-    Curves: {
-      /** Axes */
-      axes: {
-        [key: string]: {
-          [key: string]: unknown;
+        /** AbstainPoint */
+        AbstainPoint: {
+            /** Coverage */
+            coverage: number;
+            /** N Accepted */
+            n_accepted: number;
+            /** Risk */
+            risk: number;
+            /** Tau */
+            tau: number;
         };
-      };
-      /** Decoders */
-      decoders: string[];
-      /** Run Id */
-      run_id: string;
-      /**
-       * Series
-       * @description ключ: decoder|axis → levels/accuracy/kappa
-       */
-      series: {
-        [key: string]: {
-          [key: string]: unknown;
+        /** AbstainSeries */
+        AbstainSeries: {
+            /** Points */
+            points: components["schemas"]["AbstainPoint"][];
+            working_point: components["schemas"]["AbstainPoint"] | null;
         };
-      };
-    };
-    /** HTTPValidationError */
-    HTTPValidationError: {
-      /** Detail */
-      detail?: components["schemas"]["ValidationError"][];
-    };
-    /** Health */
-    Health: {
-      /** Artifacts Found */
-      artifacts_found: boolean;
-      /** N Runs */
-      n_runs: number;
-      /** Status */
-      status: string;
-      /** Version */
-      version: string;
-    };
-    /** Meta */
-    Meta: {
-      /**
-       * Axes
-       * @description оси деградации: id, label, unit, levels
-       */
-      axes: {
-        [key: string]: unknown;
-      }[];
-      /** Datasets */
-      datasets: string[];
-      /** Decoders */
-      decoders: string[];
-      /** Default Seed */
-      default_seed: number;
-      /** Versions */
-      versions: {
-        [key: string]: string;
-      };
-    };
-    /** PreviewRequest */
-    PreviewRequest: {
-      /** Axis */
-      axis: string;
-      /**
-       * Decoder
-       * @default csp_lda
-       */
-      decoder: string;
-      /** Level */
-      level: number;
-      /** Run Id */
-      run_id: string;
-      /**
-       * Subject
-       * @default s01
-       */
-      subject: string;
-      /**
-       * Tau
-       * @default 0.75
-       */
-      tau: number;
-      /** Trial Idx */
-      trial_idx: number;
-    };
-    /** RunInfo */
-    RunInfo: {
-      /** Has Config */
-      has_config: boolean;
-      /** Has Summary */
-      has_summary: boolean;
-      /** Id */
-      id: string;
-    };
-    /** RunsList */
-    RunsList: {
-      /** Default Run */
-      default_run: string | null;
-      /** Runs */
-      runs: components["schemas"]["RunInfo"][];
-    };
-    /** Summary */
-    Summary: {
-      /**
-       * Entries
-       * @description ключ: decoder|axis|level
-       */
-      entries: {
-        [key: string]: components["schemas"]["SummaryEntry"];
-      };
-      /** Failure Points */
-      failure_points: {
-        [key: string]: {
-          [key: string]: number | null;
+        /** ChannelImportance */
+        ChannelImportance: {
+            /** Decoder */
+            decoder: string;
+            /** Per Subject */
+            per_subject: {
+                [key: string]: {
+                    [key: string]: unknown;
+                };
+            };
+            /** Run Id */
+            run_id: string;
+            /** Top5 */
+            top5: {
+                [key: string]: unknown;
+            }[];
         };
-      };
-      /** Run Id */
-      run_id: string;
+        /** Curves */
+        Curves: {
+            /** Axes */
+            axes: {
+                [key: string]: {
+                    [key: string]: unknown;
+                };
+            };
+            /** Decoders */
+            decoders: string[];
+            /** Run Id */
+            run_id: string;
+            /**
+             * Series
+             * @description ключ: decoder|axis → levels/accuracy/kappa
+             */
+            series: {
+                [key: string]: {
+                    [key: string]: unknown;
+                };
+            };
+        };
+        /** HTTPValidationError */
+        HTTPValidationError: {
+            /** Detail */
+            detail?: components["schemas"]["ValidationError"][];
+        };
+        /** Health */
+        Health: {
+            /** Artifacts Found */
+            artifacts_found: boolean;
+            /** N Runs */
+            n_runs: number;
+            /** Status */
+            status: string;
+            /** Version */
+            version: string;
+        };
+        /** Meta */
+        Meta: {
+            /**
+             * Axes
+             * @description оси деградации: id, label, unit, levels
+             */
+            axes: {
+                [key: string]: unknown;
+            }[];
+            /** Datasets */
+            datasets: string[];
+            /** Decoders */
+            decoders: string[];
+            /** Default Seed */
+            default_seed: number;
+            /** Versions */
+            versions: {
+                [key: string]: string;
+            };
+        };
+        /** PreviewRequest */
+        PreviewRequest: {
+            /** Axis */
+            axis: string;
+            /**
+             * Decoder
+             * @default csp_lda
+             */
+            decoder: string;
+            /** Level */
+            level: number;
+            /** Run Id */
+            run_id: string;
+            /**
+             * Subject
+             * @default s01
+             */
+            subject: string;
+            /**
+             * Tau
+             * @default 0.75
+             */
+            tau: number;
+            /** Trial Idx */
+            trial_idx: number;
+        };
+        /** RunInfo */
+        RunInfo: {
+            /** Has Config */
+            has_config: boolean;
+            /** Has Summary */
+            has_summary: boolean;
+            /** Id */
+            id: string;
+        };
+        /** RunsList */
+        RunsList: {
+            /** Default Run */
+            default_run: string | null;
+            /** Runs */
+            runs: components["schemas"]["RunInfo"][];
+        };
+        /** Summary */
+        Summary: {
+            /**
+             * Entries
+             * @description ключ: decoder|axis|level
+             */
+            entries: {
+                [key: string]: components["schemas"]["SummaryEntry"];
+            };
+            /** Failure Points */
+            failure_points: {
+                [key: string]: {
+                    [key: string]: number | null;
+                };
+            };
+            /** Run Id */
+            run_id: string;
+        };
+        /** SummaryEntry */
+        SummaryEntry: {
+            /** Accuracy Ci Hi */
+            accuracy_ci_hi: number;
+            /** Accuracy Ci Lo */
+            accuracy_ci_lo: number;
+            /** Accuracy Max */
+            accuracy_max: number;
+            /** Accuracy Mean */
+            accuracy_mean: number;
+            /** Accuracy Median */
+            accuracy_median: number;
+            /** Accuracy Min */
+            accuracy_min: number;
+            /** Kappa Median */
+            kappa_median: number;
+            /** Macro F1 Median */
+            macro_f1_median: number;
+            /** N Subjects */
+            n_subjects: number;
+            /** N Trials */
+            n_trials: number;
+        };
+        /** TrialRow */
+        TrialRow: {
+            /** Confidence */
+            confidence: number;
+            /** Predicted */
+            predicted: number;
+            /** Trial Idx */
+            trial_idx: number;
+            /** Y True */
+            y_true: number;
+        };
+        /** TrialsPage */
+        TrialsPage: {
+            /** Run Id */
+            run_id: string;
+            /** Subject */
+            subject: string;
+            /** Total */
+            total: number;
+            /** Trials */
+            trials: components["schemas"]["TrialRow"][];
+        };
+        /** ValidationError */
+        ValidationError: {
+            /** Context */
+            ctx?: Record<string, never>;
+            /** Input */
+            input?: unknown;
+            /** Location */
+            loc: (string | number)[];
+            /** Message */
+            msg: string;
+            /** Error Type */
+            type: string;
+        };
     };
-    /** SummaryEntry */
-    SummaryEntry: {
-      /** Accuracy Ci Hi */
-      accuracy_ci_hi: number;
-      /** Accuracy Ci Lo */
-      accuracy_ci_lo: number;
-      /** Accuracy Max */
-      accuracy_max: number;
-      /** Accuracy Mean */
-      accuracy_mean: number;
-      /** Accuracy Median */
-      accuracy_median: number;
-      /** Accuracy Min */
-      accuracy_min: number;
-      /** Kappa Median */
-      kappa_median: number;
-      /** Macro F1 Median */
-      macro_f1_median: number;
-      /** N Subjects */
-      n_subjects: number;
-      /** N Trials */
-      n_trials: number;
-    };
-    /** TrialRow */
-    TrialRow: {
-      /** Confidence */
-      confidence: number;
-      /** Predicted */
-      predicted: number;
-      /** Trial Idx */
-      trial_idx: number;
-      /** Y True */
-      y_true: number;
-    };
-    /** TrialsPage */
-    TrialsPage: {
-      /** Run Id */
-      run_id: string;
-      /** Subject */
-      subject: string;
-      /** Total */
-      total: number;
-      /** Trials */
-      trials: components["schemas"]["TrialRow"][];
-    };
-    /** ValidationError */
-    ValidationError: {
-      /** Context */
-      ctx?: Record<string, never>;
-      /** Input */
-      input?: unknown;
-      /** Location */
-      loc: (string | number)[];
-      /** Message */
-      msg: string;
-      /** Error Type */
-      type: string;
-    };
-  };
-  responses: never;
-  parameters: never;
-  requestBodies: never;
-  headers: never;
-  pathItems: never;
+    responses: never;
+    parameters: never;
+    requestBodies: never;
+    headers: never;
+    pathItems: never;
 }
 export type $defs = Record<string, never>;
 export interface operations {
-  health_api_health_get: {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    health_api_health_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Health"];
+                };
+            };
+        };
     };
-    requestBody?: never;
-    responses: {
-      /** @description Successful Response */
-      200: {
-        headers: {
-          [name: string]: unknown;
+    meta_api_meta_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
         };
-        content: {
-          "application/json": components["schemas"]["Health"];
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Meta"];
+                };
+            };
         };
-      };
     };
-  };
-  meta_api_meta_get: {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    preview_api_preview_post: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PreviewRequest"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": unknown;
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
     };
-    requestBody?: never;
-    responses: {
-      /** @description Successful Response */
-      200: {
-        headers: {
-          [name: string]: unknown;
+    runs_api_runs_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
         };
-        content: {
-          "application/json": components["schemas"]["Meta"];
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RunsList"];
+                };
+            };
         };
-      };
     };
-  };
-  preview_api_preview_post: {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    run_abstain_api_runs__run_id__abstain_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                run_id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Abstain"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
     };
-    requestBody: {
-      content: {
-        "application/json": components["schemas"]["PreviewRequest"];
-      };
+    run_channels_api_runs__run_id__channels_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                run_id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ChannelImportance"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
     };
-    responses: {
-      /** @description Successful Response */
-      200: {
-        headers: {
-          [name: string]: unknown;
+    run_curves_api_runs__run_id__curves_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                run_id: string;
+            };
+            cookie?: never;
         };
-        content: {
-          "application/json": unknown;
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Curves"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
         };
-      };
-      /** @description Validation Error */
-      422: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["HTTPValidationError"];
-        };
-      };
     };
-  };
-  runs_api_runs_get: {
-    parameters: {
-      query?: never;
-      header?: never;
-      path?: never;
-      cookie?: never;
+    run_export_api_runs__run_id__export_get: {
+        parameters: {
+            query?: {
+                format?: string;
+            };
+            header?: never;
+            path: {
+                run_id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        [key: string]: unknown;
+                    };
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
     };
-    requestBody?: never;
-    responses: {
-      /** @description Successful Response */
-      200: {
-        headers: {
-          [name: string]: unknown;
+    run_per_subject_api_runs__run_id__per_subject_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                run_id: string;
+            };
+            cookie?: never;
         };
-        content: {
-          "application/json": components["schemas"]["RunsList"];
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        [key: string]: unknown;
+                    };
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
         };
-      };
     };
-  };
-  run_abstain_api_runs__run_id__abstain_get: {
-    parameters: {
-      query?: never;
-      header?: never;
-      path: {
-        run_id: string;
-      };
-      cookie?: never;
+    run_summary_api_runs__run_id__summary_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                run_id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Summary"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
     };
-    requestBody?: never;
-    responses: {
-      /** @description Successful Response */
-      200: {
-        headers: {
-          [name: string]: unknown;
+    run_trials_api_runs__run_id__trials_get: {
+        parameters: {
+            query: {
+                /** @description испытуемый, например s01 */
+                subject: string;
+                n?: number;
+                offset?: number;
+                decoder?: string;
+            };
+            header?: never;
+            path: {
+                run_id: string;
+            };
+            cookie?: never;
         };
-        content: {
-          "application/json": components["schemas"]["Abstain"];
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TrialsPage"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
         };
-      };
-      /** @description Validation Error */
-      422: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["HTTPValidationError"];
-        };
-      };
     };
-  };
-  run_channels_api_runs__run_id__channels_get: {
-    parameters: {
-      query?: never;
-      header?: never;
-      path: {
-        run_id: string;
-      };
-      cookie?: never;
-    };
-    requestBody?: never;
-    responses: {
-      /** @description Successful Response */
-      200: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["ChannelImportance"];
-        };
-      };
-      /** @description Validation Error */
-      422: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["HTTPValidationError"];
-        };
-      };
-    };
-  };
-  run_curves_api_runs__run_id__curves_get: {
-    parameters: {
-      query?: never;
-      header?: never;
-      path: {
-        run_id: string;
-      };
-      cookie?: never;
-    };
-    requestBody?: never;
-    responses: {
-      /** @description Successful Response */
-      200: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["Curves"];
-        };
-      };
-      /** @description Validation Error */
-      422: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["HTTPValidationError"];
-        };
-      };
-    };
-  };
-  run_export_api_runs__run_id__export_get: {
-    parameters: {
-      query?: {
-        format?: string;
-      };
-      header?: never;
-      path: {
-        run_id: string;
-      };
-      cookie?: never;
-    };
-    requestBody?: never;
-    responses: {
-      /** @description Successful Response */
-      200: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": {
-            [key: string]: unknown;
-          };
-        };
-      };
-      /** @description Validation Error */
-      422: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["HTTPValidationError"];
-        };
-      };
-    };
-  };
-  run_per_subject_api_runs__run_id__per_subject_get: {
-    parameters: {
-      query?: never;
-      header?: never;
-      path: {
-        run_id: string;
-      };
-      cookie?: never;
-    };
-    requestBody?: never;
-    responses: {
-      /** @description Successful Response */
-      200: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": {
-            [key: string]: unknown;
-          };
-        };
-      };
-      /** @description Validation Error */
-      422: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["HTTPValidationError"];
-        };
-      };
-    };
-  };
-  run_summary_api_runs__run_id__summary_get: {
-    parameters: {
-      query?: never;
-      header?: never;
-      path: {
-        run_id: string;
-      };
-      cookie?: never;
-    };
-    requestBody?: never;
-    responses: {
-      /** @description Successful Response */
-      200: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["Summary"];
-        };
-      };
-      /** @description Validation Error */
-      422: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["HTTPValidationError"];
-        };
-      };
-    };
-  };
-  run_trials_api_runs__run_id__trials_get: {
-    parameters: {
-      query: {
-        /** @description испытуемый, например s01 */
-        subject: string;
-        n?: number;
-        offset?: number;
-        decoder?: string;
-      };
-      header?: never;
-      path: {
-        run_id: string;
-      };
-      cookie?: never;
-    };
-    requestBody?: never;
-    responses: {
-      /** @description Successful Response */
-      200: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["TrialsPage"];
-        };
-      };
-      /** @description Validation Error */
-      422: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["HTTPValidationError"];
-        };
-      };
-    };
-  };
 }

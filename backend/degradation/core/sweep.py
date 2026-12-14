@@ -37,6 +37,12 @@ AXES: dict[str, dict[str, Any]] = {
         "levels": [10.0, 25.0, 50.0],
         "level_desc": "доля обнулённых каналов",
     },
+    "a2i": {
+        "label": "Выпадение каналов (интерполяция)",
+        "unit": "%",
+        "levels": [10.0, 25.0, 50.0],
+        "level_desc": "доля каналов, восстановленных от соседей",
+    },
     "a3": {
         "label": "Дрейф и наводка",
         "unit": "σ",
@@ -114,8 +120,13 @@ def apply_degradation(
     """
     if axis == "a1":
         return noise_mod.add_white_noise(x, level, rng, sfreq=sfreq)
-    if axis == "a2":
-        out, _dropped = channels_mod.drop_random(x, ch_names, level / 100.0, rng)
+    if axis in ("a2", "a2i"):
+        # a2 — обнуление (режим «нет восстановления»); a2i — то же обнуление,
+        # но дропнутые каналы восстанавливаются интерполяцией от 3 ближайших
+        # соседей (контрольное условие ТЗ: «с интерполяцией — как улучшение»)
+        out, dropped = channels_mod.drop_random(x, ch_names, level / 100.0, rng)
+        if axis == "a2i":
+            out = channels_mod.interpolate_dropped(out, ch_names, dropped)
         return out
     if axis == "a3":
         drifted = drift_mod.add_baseline_drift(x, level, rng, sfreq=sfreq)

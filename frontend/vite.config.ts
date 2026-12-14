@@ -17,7 +17,11 @@ export default defineConfig({
     environment: "jsdom",
     setupFiles: ["src/test/setup.tsx"],
     coverage: {
-      thresholds: { lines: 0 },
+      // NFR-8: 80% строк. Исключены точка входа (роутер, только побочные
+      // эффекты) и клиент API (тонкая обёртка над сгенерированным
+      // openapi-fetch; его типы проверяет CI-сверка schema.d.ts)
+      thresholds: { lines: 80 },
+      exclude: ["src/main.tsx", "src/api/client.ts", "src/api/schema.d.ts", "src/test/**"],
       reporter: ["text"],
     },
   },
